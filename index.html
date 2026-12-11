@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#192726">
+  <title>我们的故事</title>
+  <link rel="stylesheet" href="styles.css?v=20261208-scene-images">
+  <script defer src="story-data.js?v=20261208-scene-images"></script>
+  <script defer src="story-state.js?v=20261208-scene-images"></script>
+  <script defer src="travel-camera.js?v=20261208-scene-images"></script>
+  <script defer src="story-app.js?v=20261208-scene-images"></script>
+</head>
+<body>
+  <main id="story" aria-label="我们的故事">
+    <div class="picture-shell">
+      <section id="stage" class="stage" aria-label="故事画面">
+        <div id="art-layer" class="art-layer"></div>
+        <div id="interaction-layer" class="interaction-layer"></div>
+        <div id="image-loading" class="image-loading" hidden aria-hidden="true"><span class="spinner"></span></div>
+      </section>
+      <nav class="picture-controls" aria-label="画面操作">
+        <button id="prev-beat" class="control" aria-label="回到上一幅画面"></button>
+        <button id="video-play" class="control" aria-label="播放视频" hidden></button>
+        <button id="restart" class="control" aria-label="从故事开头重看"></button>
+        <button id="fullscreen" class="control" aria-label="全屏查看" aria-pressed="false"></button>
+      </nav>
+    </div>
+  </main>
+  <noscript><div class="script-unavailable" role="img" aria-label="请启用 JavaScript 后重新打开"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 21h20ZM12 9v5m0 3v1"/></svg></div></noscript>
+</body>
+</html>

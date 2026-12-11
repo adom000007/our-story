@@ -1,0 +1,90 @@
+:root{color-scheme:dark;--surround:#192726;--paper:#fffaf1;--ink:#557567;--selected:#a8b8aa;--line:#c7d4c9}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;min-height:100%;background:var(--surround)}
+body{overscroll-behavior:none}
+button{-webkit-tap-highlight-color:transparent;appearance:none;cursor:pointer;font-size:0;padding:0;color:inherit;touch-action:manipulation}
+button:disabled{cursor:default}
+button:focus-visible{outline:3px solid #f5cb82;outline-offset:5px}
+svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+[hidden]{display:none!important}
+#story{width:100%;height:100svh;min-height:180px;display:grid;place-items:center;padding:16px;background:var(--surround)}
+.picture-shell{width:min(100%,calc((100svh - 92px)*16/9));position:relative}
+.stage{width:100%;aspect-ratio:16/9;position:relative;overflow:hidden;isolation:isolate;background:#e6e9e2;border-radius:3px;box-shadow:0 12px 50px #0004}
+.stage[data-swipe=true]{touch-action:pan-y;user-select:none}
+.stage:has(.camera-art) .interaction-layer{z-index:4}
+.art-layer,.interaction-layer{position:absolute;inset:0}
+.art-layer>img{display:block;width:100%;height:100%;object-fit:contain;background:var(--paper)}
+.art-layer>video{display:block;width:100%;height:100%;object-fit:contain;background:var(--paper)}
+.video-start{width:64px;height:64px;background:#fffaf1cc}
+.video-start svg{width:30px;height:30px}
+.art-layer.paired{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#c2c9bc}
+.art-half{position:relative;overflow:hidden;background:var(--paper)}
+.art-half>img{display:block;width:100%;height:100%;object-fit:cover}
+.empty-art{width:100%;height:100%;display:grid;place-items:center;background:#e6e9e2;color:#a1b0a3}
+.empty-art>svg{width:clamp(44px,8vw,104px);height:auto;stroke-width:.7;opacity:.65}
+.interaction-layer{pointer-events:none}
+.hotspot,.prop{pointer-events:auto;position:absolute;display:grid;place-items:center;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;border:1.5px solid var(--ink);background:#fffaf1eb;color:#446657;box-shadow:0 3px 12px #152b2b26;z-index:2;touch-action:none;transition:background .18s,box-shadow .18s}
+.hotspot:hover,.prop:hover{background:var(--paper);box-shadow:0 0 0 7px #fffaf146}
+.hotspot:not([aria-pressed=true])::after{content:"";position:absolute;inset:-7px;border:1px solid #fffaf1b3;border-radius:inherit;pointer-events:none;animation:invite 3s ease-out infinite}
+.hotspot[aria-pressed=true]{background:var(--ink);color:var(--paper);pointer-events:none}
+.drop-target{width:78px;height:64px;border-radius:12px;border:2px dashed #557567;background:#fffaf168}
+.drop-target svg{width:33px;height:33px}
+.drop-target.ready{background:#dcebdce8;box-shadow:0 0 0 9px #fffaf14d}
+.prop{width:58px;height:58px;left:12%;top:83%;background:var(--paper);cursor:grab}
+.prop:active{cursor:grabbing}
+.prop[aria-pressed=true]{background:var(--ink);color:var(--paper);box-shadow:0 0 0 6px #fffaf176}
+.prop.attention{animation:nudge .42s ease-in-out}
+.prop.dragging{z-index:5;box-shadow:0 8px 24px #15322466}
+.picture-controls{display:flex;align-items:center;gap:8px;height:60px;padding:8px 0 0;color:var(--line)}
+.control{display:grid;place-items:center;width:44px;height:44px;border:1px solid transparent;border-radius:50%;background:transparent;opacity:.65;transition:opacity .2s,background .2s}
+.control svg{width:21px;height:21px;stroke-width:1.5}
+.control:hover,.control:focus-visible{opacity:1;background:#fffaf111}
+.control:disabled{opacity:.15}
+#prev-beat svg{transform:rotate(180deg)}
+#fullscreen{margin-left:auto}
+body[data-terminal=true] .picture-controls{opacity:.3}
+body[data-terminal=true] .picture-controls:hover,body[data-terminal=true] .picture-controls:focus-within{opacity:1}
+.image-loading{position:absolute;inset:0;z-index:6;display:grid;place-items:center;background:#e6e9e2de;pointer-events:none}
+.spinner{width:30px;height:30px;border:2px solid #55756730;border-top-color:#557567;border-radius:50%;animation:spin 1s linear infinite}
+.image-error{height:100%;display:grid;place-content:center;justify-items:center;gap:22px;background:#e6e9e2;color:#849a89}
+.image-error>svg{width:70px;height:70px;stroke-width:.8}
+.image-error button{width:48px;height:48px;display:grid;place-items:center;border:1px solid #849a89;border-radius:50%;background:var(--paper);color:#557567}
+.stage[data-error=true] .interaction-layer{visibility:hidden}
+.script-unavailable{position:fixed;inset:0;display:grid;place-items:center;background:var(--surround);color:var(--line)}
+.script-unavailable svg{width:60px;height:60px}
+.camera-art{background:#282923}
+.camera-background{position:absolute;inset:0;overflow:hidden}
+.camera-background img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(clamp(8px,1.05vw,19px));transform:scale(1.08);user-select:none}
+.camera-screen{position:absolute;overflow:hidden;background:#211e1b;border-radius:1.1%;isolation:isolate}
+.camera-screen>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#211e1b;user-select:none}
+.camera-art>.camera-foreground{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:transparent;pointer-events:none;z-index:2}
+.camera-shutter{position:absolute;pointer-events:auto;z-index:3;min-width:32px;min-height:26px;border:0;border-radius:50%;background:transparent;color:#fff1d3;touch-action:manipulation}
+.camera-shutter:not(:disabled)::after{content:"";position:absolute;inset:2%;border:2px solid #ffe7b9bb;border-radius:50%;animation:camera-invite 2.8s ease-out infinite}
+.camera-shutter:hover:not(:disabled){background:#ffe7b922;box-shadow:0 0 0 4px #ffe7b933}
+.camera-shutter:focus-visible{outline:3px solid #ffe7b9;outline-offset:2px}
+.camera-shutter.is-capturing{background:#211e1b22}
+.camera-captured{position:absolute;left:61%;top:77%;width:clamp(18px,2.5vw,34px);height:clamp(18px,2.5vw,34px);display:grid;place-items:center;border-radius:50%;background:#243b2cdd;color:#fff4d9;box-shadow:0 1px 7px #0003}
+.camera-captured svg{width:70%;height:70%}
+.camera-swipe-hint{position:absolute;right:6%;bottom:6.8%;display:flex;flex-direction:row-reverse;align-items:center;gap:8px;padding:6px 12px;border-radius:30px;color:#fff4d9;background:#211e1b99}
+.camera-swipe-hint svg{width:clamp(15px,2vw,26px);height:clamp(15px,2vw,26px)}
+.camera-swipe-hint svg:last-child{transform:rotate(180deg);animation:camera-guide 2.4s ease-in-out infinite}
+.opening-swipe-hint{right:4%;bottom:4%;color:#8f71ad;background:#fffc;border:1px solid #bca4d65c}
+.opening-card-outgoing{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:5;pointer-events:none;background:white}
+.camera-flash{position:absolute;inset:0;background:#fffaf1;opacity:0;z-index:3;pointer-events:none}
+.camera-shooting .camera-flash{animation:camera-flash .38s ease-out}
+.camera-enter-left .camera-screen>img:not(.camera-outgoing){animation:camera-enter .5s cubic-bezier(.2,.7,.25,1)}
+.camera-enter-left .camera-background>img:not(.camera-outgoing){animation:camera-world-enter .5s cubic-bezier(.2,.7,.25,1)}
+.camera-outgoing{z-index:1;animation:camera-leave .5s cubic-bezier(.2,.7,.25,1) forwards}
+.camera-background>.camera-outgoing{animation-name:camera-world-leave}
+@keyframes camera-invite{0%,30%{transform:scale(.85);opacity:.65}85%,100%{transform:scale(1.14);opacity:0}}
+@keyframes camera-guide{0%,100%{translate:0 0}55%{translate:-6px 0}}
+@keyframes camera-flash{0%{opacity:0}12%{opacity:.85}100%{opacity:0}}
+@keyframes camera-enter{from{transform:translateX(100%)}to{transform:translateX(0)}}
+@keyframes camera-leave{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+@keyframes camera-world-enter{from{transform:translateX(100%) scale(1.08)}to{transform:translateX(0) scale(1.08)}}
+@keyframes camera-world-leave{from{transform:translateX(0) scale(1.08)}to{transform:translateX(-100%) scale(1.08)}}
+@keyframes invite{0%,35%{transform:scale(.92);opacity:.65}85%,100%{transform:scale(1.24);opacity:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes nudge{0%,100%{translate:0 0}30%{translate:-5px 0}65%{translate:5px 0}}
+@media(max-width:600px){#story{padding:8px}.picture-shell{width:min(100%,calc((100svh - 76px)*16/9))}.stage{border-radius:2px}.hotspot{width:38px;height:38px}.hotspot svg{width:20px;height:20px}.drop-target{width:54px;height:46px}.prop{width:43px;height:43px;top:81%;left:12%}.picture-controls{height:60px}.hotspot:not([aria-pressed=true])::after{inset:-4px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

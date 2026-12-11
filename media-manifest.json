@@ -1,0 +1,183 @@
+[
+  {
+    "id": "S01_growth",
+    "src": "assets/video/S01-growth-v2-20261206.mp4",
+    "poster": "assets/video/S01-growth-v2-20261206-poster.jpg",
+    "original": "03_人物场景与动作素材/用户最新成片_七图更新_20261206/各自长大.mp4",
+    "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/各自长大.mp4",
+    "approved_for_use": true,
+    "authorization": "用户本轮要求以结果文件夹现有全部视频为最新版本更新",
+    "sha256": "46c3f951672db70998d5ae698cf78530632c4e6316f924bbfe854b8add6c21ff",
+    "exact_copy": true,
+    "duration_seconds": 11.017,
+    "resolution": [
+      1280,
+      720
+    ],
+    "browser_muted": true,
+    "end_behavior": "advance",
+    "auto_continue": false,
+    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧"
+  },
+  {
+    "id": "S03_running_medal",
+    "end_behavior": "advance",
+    "auto_continue": false,
+    "src": "assets/video/S03-running-medal-849c50e085.mp4",
+    "poster": "assets/video/S03-running-medal-849c50e085-poster.jpg",
+    "original": "03_人物场景与动作素材/用户最新成片_七图更新_20261206/S03-女生跑步及领奖.mp4",
+    "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/S03-女生跑步及领奖.mp4",
+    "sha256": "849c50e0856335ca30ed353000ebca252e3838983de38fced13c132c49faf1be",
+    "resolution": [
+      1280,
+      720
+    ],
+    "duration_seconds": 10.017,
+    "approved_for_use": true,
+    "authorization": "用户本轮要求以结果文件夹现有全部视频为最新版本更新",
+    "exact_copy": true,
+    "browser_muted": true,
+    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧"
+  },
+  {
+    "id": "S06_summer",
+    "src": "assets/video/S06-summer.mp4",
+    "poster": "assets/video/S06-summer-poster.jpg",
+    "original": "03_人物场景与动作素材/用户最新成片_七图更新_20261206/S6-1.mp4",
+    "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/S6-1.mp4",
+    "approved_for_use": true,
+    "authorization": "用户本轮要求以结果文件夹现有全部视频为最新版本更新",
+    "sha256": "755bbdadff6f4a18348dacc24b7451a7bac8eb361a71ab359ad2733050939182",
+    "exact_copy": true,
+    "duration_seconds": 10.017,
+    "resolution": [
+      1280,
+      720
+    ],
+    "browser_muted": true,
+    "end_behavior": "advance",
+    "auto_continue": true,
+    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧"
+  },
+  {
+    "id": "S06_colleges",
+    "src": "assets/video/S06-colleges.mp4",
+    "poster": "assets/video/S06-colleges-poster.jpg",
+    "original": "03_人物场景与动作素材/用户最新成片_七图更新_20261206/S6-2.mp4",
+    "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/S6-2.mp4",
+    "approved_for_use": true,
+    "authorization": "用户本轮要求以结果文件夹现有全部视频为最新版本更新",
+    "sha256": "ab88171197806869e4f5e3476a7ca1fda16bc854bef73cc726e40dde04168daa",
+    "exact_copy": true,
+    "duration_seconds": 10.017,
+    "resolution": [
+      1280,
+      720
+    ],
+    "browser_muted": true,
+    "end_behavior": "advance",
+    "auto_continue": false,
+    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧"
+  },
+  {
+    "id": "S07_together_video",
+    "src": "assets/video/S07-together.mp4",
+    "poster": "assets/video/S07-together-poster.jpg",
+    "original": "03_人物场景与动作素材/用户最新成片_七图更新_20261206/S07.mp4",
+    "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/S07.mp4",
+    "approved_for_use": true,
+    "authorization": "用户本轮要求以结果文件夹现有全部视频为最新版本更新",
+    "sha256": "fbe69779c0d53922d65065bd3cfc25f31e1cc667fbd435578e35a0c9c8f59cb0",
+    "exact_copy": true,
+    "duration_seconds": 15.017,
+    "resolution": [
+      1280,
+      720
+    ],
+    "browser_muted": true,
+    "end_behavior": "advance",
+    "auto_continue": false,
+    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧"
+  },
+  {
+    "id": "S08_distance_video",
+    "src": "assets/video/S08-distance-4c5ffc4eb7.mp4",
+    "poster": "assets/video/S08-distance-4c5ffc4eb7-poster.jpg",
+    "original": "03_人物场景与动作素材/用户最新成片_七图更新_20261206/S08.mp4",
+    "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/S08.mp4",
+    "approved_for_use": true,
+    "authorization": "用户本轮要求以结果文件夹现有全部视频为最新版本更新",
+    "sha256": "4c5ffc4eb7a508a8ba12d8e122d2f4ce591f93dfa24829d157bf9694f2b7b043",
+    "exact_copy": true,
+    "duration_seconds": 15.567,
+    "resolution": [
+      1280,
+      720
+    ],
+    "browser_muted": true,
+    "end_behavior": "advance",
+    "auto_continue": false,
+    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧"
+  },
+  {
+    "id": "S09_reunion_video",
+    "src": "assets/video/S09-reunion-8e89f74148.mp4",
+    "poster": "assets/video/S09-reunion-8e89f74148-poster.jpg",
+    "original": "03_人物场景与动作素材/用户最新成片_七图更新_20261206/S09.mp4",
+    "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/S09.mp4",
+    "approved_for_use": true,
+    "authorization": "用户本轮要求以结果文件夹现有全部视频为最新版本更新",
+    "sha256": "8e89f7414813f307d092ea62573cff353b3ab170fd29d8fda988228f4c1b6694",
+    "exact_copy": true,
+    "duration_seconds": 16.2,
+    "resolution": [
+      1280,
+      720
+    ],
+    "browser_muted": true,
+    "end_behavior": "advance",
+    "auto_continue": false,
+    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧"
+  },
+  {
+    "id": "S13_daily_video",
+    "src": "assets/video/S13-daily.mp4",
+    "poster": "assets/video/S13-daily-poster.jpg",
+    "original": "03_人物场景与动作素材/用户最新成片_七图更新_20261206/S13.mp4",
+    "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/S13.mp4",
+    "approved_for_use": true,
+    "authorization": "用户本轮要求以结果文件夹现有全部视频为最新版本更新",
+    "sha256": "f3c701dbc5a210f009c4a2b8d433e1808eee2cca5d68ed85012145af28ad75ea",
+    "exact_copy": true,
+    "duration_seconds": 12.017,
+    "resolution": [
+      1280,
+      720
+    ],
+    "browser_muted": true,
+    "end_behavior": "advance",
+    "auto_continue": false,
+    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧"
+  },
+  {
+    "id": "S14_home_video",
+    "src": "assets/video/S14-home.mp4",
+    "poster": "assets/video/S14-home-poster.jpg",
+    "original": "03_人物场景与动作素材/用户最新成片_七图更新_20261206/S14.mp4",
+    "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/S14.mp4",
+    "approved_for_use": true,
+    "authorization": "用户本轮要求以结果文件夹现有全部视频为最新版本更新",
+    "sha256": "674112b560acef2d61b9b2f21325418cf93400806f2cd05868f7890d9d3455ec",
+    "exact_copy": true,
+    "duration_seconds": 11.017,
+    "resolution": [
+      1280,
+      720
+    ],
+    "browser_muted": true,
+    "end_behavior": "hold",
+    "auto_continue": false,
+    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧",
+    "end_poster": "assets/video/S14-home-last-frame.png"
+  }
+]
