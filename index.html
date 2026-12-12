@@ -5,11 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#192726">
   <title>我们的故事</title>
-  <link rel="stylesheet" href="styles.css?v=20261208-scene-images">
-  <script defer src="story-data.js?v=20261208-scene-images"></script>
-  <script defer src="story-state.js?v=20261208-scene-images"></script>
+  <link rel="stylesheet" href="styles.css?v=20261212-cover-bgm-preload">
+  <script defer src="story-data.js?v=20261212-growth-card"></script>
+  <script defer src="story-state.js?v=20261212-home-drag"></script>
   <script defer src="travel-camera.js?v=20261208-scene-images"></script>
-  <script defer src="story-app.js?v=20261208-scene-images"></script>
+  <script defer src="story-media.js?v=20261212-cover-bgm-preload"></script>
+  <script defer src="story-app.js?v=20261212-cover-bgm-preload"></script>
 </head>
 <body>
   <main id="story" aria-label="我们的故事">
@@ -18,11 +19,17 @@
         <div id="art-layer" class="art-layer"></div>
         <div id="interaction-layer" class="interaction-layer"></div>
         <div id="image-loading" class="image-loading" hidden aria-hidden="true"><span class="spinner"></span></div>
+        <div id="asset-preload" class="asset-preload">
+          <img id="preload-cover" alt="" draggable="false">
+          <div id="asset-progress" class="asset-progress" role="progressbar" aria-label="准备完整故事" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="asset-progress-fill"></span></div>
+          <button id="asset-retry" class="asset-retry" aria-label="重试未完成的素材加载" hidden></button>
+        </div>
       </section>
-      <nav class="picture-controls" aria-label="画面操作">
+      <nav id="picture-controls" class="picture-controls" aria-label="画面操作" hidden>
         <button id="prev-beat" class="control" aria-label="回到上一幅画面"></button>
         <button id="video-play" class="control" aria-label="播放视频" hidden></button>
         <button id="restart" class="control" aria-label="从故事开头重看"></button>
+        <button id="music-toggle" class="control" aria-label="播放背景音乐" aria-pressed="false" hidden></button>
         <button id="fullscreen" class="control" aria-label="全屏查看" aria-pressed="false"></button>
       </nav>
     </div>

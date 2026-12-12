@@ -826,5 +826,29 @@
     "source_sha256": "f0848016284e3ea502fe8a084b18ce8b13ba43d87da45c8eb63b2a4c143ec00e",
     "web_sha256": "f0848016284e3ea502fe8a084b18ce8b13ba43d87da45c8eb63b2a4c143ec00e",
     "processing": "原始PNG逐字节复制"
+  },
+  {
+    "id": "S03_school_photo_20261212",
+    "src": "assets/S03_school_photo_20261212.png",
+    "thumb": "assets/thumbs/S03_school_photo_20261212.jpg",
+    "title": "校园运动场合照",
+    "approved": true,
+    "original": "03_人物场景与动作素材/已确认追加图片_20261212/S03_school_photo_20261212.png",
+    "exact_copy": true,
+    "source_sha256": "ce2a99583c2c13e15a579439ed64e2abd858d849df74e65d710154f6c9ade441",
+    "web_sha256": "ce2a99583c2c13e15a579439ed64e2abd858d849df74e65d710154f6c9ade441",
+    "processing": "原始PNG逐字节复制；缩略图仅等比例缩小"
+  },
+  {
+    "id": "CARD01_bookends_20261212",
+    "src": "assets/CARD01_bookends_20261212.png",
+    "thumb": "assets/thumbs/CARD01_bookends_20261212.jpg",
+    "title": "首尾主题图",
+    "approved": true,
+    "original": "03_人物场景与动作素材/首尾图与BGM_20261212/首尾图_用户原图.png",
+    "exact_copy": true,
+    "source_sha256": "5f01580f40b3d7b6f997742be186f5051e903a60a7af933a3b1d89c1752fd513",
+    "web_sha256": "5f01580f40b3d7b6f997742be186f5051e903a60a7af933a3b1d89c1752fd513",
+    "processing": "用户原始PNG逐字节复制，首尾复用"
   }
 ]

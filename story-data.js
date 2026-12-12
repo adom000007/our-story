@@ -622,6 +622,24 @@ window.STORY_DATA = {
       "approved": true,
       "original": "03_人物场景与动作素材/已确认补图_20261208/S10_study_20261208.png",
       "exact_copy": true
+    },
+    "S03_school_photo_20261212": {
+      "id": "S03_school_photo_20261212",
+      "src": "assets/S03_school_photo_20261212.png",
+      "thumb": "assets/thumbs/S03_school_photo_20261212.jpg",
+      "title": "校园运动场合照",
+      "approved": true,
+      "original": "03_人物场景与动作素材/已确认追加图片_20261212/S03_school_photo_20261212.png",
+      "exact_copy": true
+    },
+    "CARD01_bookends_20261212": {
+      "id": "CARD01_bookends_20261212",
+      "src": "assets/CARD01_bookends_20261212.png",
+      "thumb": "assets/thumbs/CARD01_bookends_20261212.jpg",
+      "title": "首尾主题图",
+      "approved": true,
+      "original": "03_人物场景与动作素材/首尾图与BGM_20261212/首尾图_用户原图.png",
+      "exact_copy": true
     }
   },
   "chapters": [
@@ -630,15 +648,33 @@ window.STORY_DATA = {
       "title": "各自长大",
       "group": "在遇见以前",
       "summary": "两人从婴儿各自成长到高中。",
-      "notes": "先显示新版开场图，左划播放成长视频；播完停在Hello过场图，等待左划进入S02。",
+      "notes": "主题图开场，素材备齐后左划进入“我们长大啦！”，再次左划播放各自长大视频；音乐连续。",
       "beats": [
         {
           "id": "opening_card",
+          "title": "故事开始",
+          "art": "CARD01_bookends_20261212",
+          "fact": "用户指定的过场图片及插入位置。",
+          "action": "从右向左滑动。",
+          "response": "进入“我们长大啦！”过场图。",
+          "change": "按用户指定顺序衔接剧情。",
+          "interaction": {
+            "type": "swipe",
+            "targets": [],
+            "hint": "从右向左滑动，进入下一段。",
+            "autoplay_next": false
+          },
+          "note": "主题图作为第一屏，素材备齐后左划进入“我们长大啦！”过场图。",
+          "reference": false,
+          "pair": false
+        },
+        {
+          "id": "growth_card",
           "title": "我们长大啦！",
           "art": "CARD01_growth",
           "fact": "用户指定的过场图片及插入位置。",
           "action": "从右向左滑动。",
-          "response": "进入下一段画面。",
+          "response": "进入各自长大视频并自动播放。",
           "change": "按用户指定顺序衔接剧情。",
           "interaction": {
             "type": "swipe",
@@ -646,7 +682,7 @@ window.STORY_DATA = {
             "hint": "从右向左滑动，进入下一段。",
             "autoplay_next": true
           },
-          "note": "用户原图完整显示；图内文字按本轮明确要求保留。",
+          "note": "2026年12月12日按用户要求恢复原“我们长大啦！”图片，放在主题图之后、成长视频之前。",
           "reference": false,
           "pair": false
         },
@@ -704,13 +740,21 @@ window.STORY_DATA = {
         {
           "id": "class",
           "title": "同班初见",
-          "art": "S02_class_20261208",
+          "art": null,
+          "video": {
+            "src": "assets/video/S02-class-first-meet.mp4",
+            "poster": "assets/video/S02-class-first-meet-poster.jpg",
+            "muted": true,
+            "autoplay": false,
+            "duration_seconds": 10.079,
+            "approved_for_use": true
+          },
           "fact": "同入斗门一中，高一上学期同班；男主觉得她漂亮，但交集很少。",
-          "action": "拟演绎：她抱书经过座位，你收椅子让路、看向她。",
-          "response": "她继续经过，尚未形成密切互动。",
+          "action": "视频：两人在教室走道相遇，你主动打招呼，随后擦肩而过。",
+          "response": "她回以招呼，微笑后各自离开。",
           "change": "单向注意的开始。",
           "interaction": {
-            "type": "tap",
+            "type": "tap-play",
             "targets": [
               {
                 "id": "go",
@@ -720,22 +764,29 @@ window.STORY_DATA = {
                 "icon": "touch"
               }
             ],
-            "hint": "点击左侧的他，查看下一步"
+            "hint": "点击左侧的他，看看初次见面"
           },
-          "note": "2026年12月8日用户要求接入新图。教室布局、抱书与让路为导演演绎；现为静态图互动。",
+          "note": "2026年12月12日接入《首次见面》视频；视频首帧静止，点击左侧男生后播放，播完进入短发事件。",
           "reference": false,
           "pair": false
         },
         {
           "id": "haircut",
           "title": "分班后的短发",
-          "art": "S02_haircut_20261208",
+          "video": {
+            "src": "assets/video/S02-haircut-tap.mp4",
+            "poster": "assets/video/S02-haircut-tap-poster.jpg",
+            "muted": true,
+            "duration_seconds": 7.103,
+            "autoplay": false,
+            "approved_for_use": true
+          },
           "fact": "高一下学期分班。她路过看到你的短发，后来在微信联系你。",
-          "action": "她路过时注意到发型，露出笑意。",
-          "response": "你碰一碰头发，略显不好意思。",
+          "action": "她看见短发后转过身捂嘴笑，你挠头尬笑。",
+          "response": "视频中两人完成这次尴尬又好笑的互动。",
           "change": "这次注意引出了后来的联系。",
           "interaction": {
-            "type": "tap",
+            "type": "tap-play",
             "targets": [
               {
                 "id": "go",
@@ -745,43 +796,36 @@ window.STORY_DATA = {
                 "icon": "touch"
               }
             ],
-            "hint": "点击右侧的她，查看下一步"
+            "hint": "点击右侧的她，看看接下来"
           },
-          "note": "采用本轮短寸头V2；具体长度与普通走廊为导演演绎，不视作原照片复原。",
+          "note": "2026年12月11日接入《短发嘲笑》视频；首帧静止，点击右侧的她后播放，播完自动进入下一段。",
           "reference": false,
           "pair": false
         },
         {
           "id": "messages",
           "title": "开始聊起来",
-          "art": "S02_messages_20261208",
+          "art": null,
           "fact": "短发事件后，你们在微信聊起来，逐渐产生好感。",
-          "action": "她操作手机，你回复。",
-          "response": "双方各自看着手机露出笑意。",
+          "action": "双方操作手机打字聊天。",
+          "response": "双方各自看着手机，越聊越开心。",
           "change": "联系逐渐增多。",
           "interaction": {
-            "type": "dual",
-            "targets": [
-              {
-                "id": "left",
-                "label": "左侧手机",
-                "x": 33,
-                "y": 51,
-                "icon": "touch"
-              },
-              {
-                "id": "right",
-                "label": "右侧手机",
-                "x": 66,
-                "y": 51,
-                "icon": "touch"
-              }
-            ],
-            "hint": "依次点击左侧手机和右侧手机，查看下一步"
+            "type": "video",
+            "targets": [],
+            "hint": "进入后自动播放，播完进入下一段；从右向左滑动可跳过。"
           },
-          "note": "已补男左女右分屏联系图，沿用上一幅短发与校服；屏幕不展示可读聊天。",
+          "note": "2026年12月12日按用户要求以《聊天.mp4》替换本页静态分屏图；原视频完整接入，进入自动播放，结束进入S03/running_medal，保留左划跳过。",
           "reference": false,
-          "pair": false
+          "pair": false,
+          "video": {
+            "src": "assets/video/S02-messages-chat-20261212.mp4",
+            "poster": "assets/video/S02-messages-chat-20261212-poster.jpg",
+            "muted": true,
+            "autoplay": true,
+            "duration_seconds": 10.079,
+            "approved_for_use": true
+          }
         }
       ]
     },
@@ -792,56 +836,6 @@ window.STORY_DATA = {
       "summary": "第一次表白被拒之后，才是跑步、领奖和第一张双人合照。",
       "notes": "这时尚未确定恋爱关系；不增加牵手、拥抱。合照女左男右，沿用原照片站位。",
       "beats": [
-        {
-          "id": "confess",
-          "title": "第一次表白",
-          "art": "S03_01",
-          "fact": "你第一次当面表白，具体场地采用已授权的普通校园演绎。",
-          "action": "你紧张地走近，松开握紧的手。",
-          "response": "她停下看向你。",
-          "change": "尝试表达好感。",
-          "interaction": {
-            "type": "tap",
-            "targets": [
-              {
-                "id": "go",
-                "label": "左侧的他",
-                "x": 32,
-                "y": 60,
-                "icon": "touch"
-              }
-            ],
-            "hint": "点击左侧的他，查看下一步"
-          },
-          "note": "",
-          "reference": false,
-          "pair": false
-        },
-        {
-          "id": "rejected",
-          "title": "她轻轻摇头",
-          "art": "S03_02",
-          "fact": "第一次表白没有被接受。",
-          "action": "你表达后停住。",
-          "response": "她轻摇头，你放下手、退半步。",
-          "change": "暂时未能走到一起。",
-          "interaction": {
-            "type": "tap",
-            "targets": [
-              {
-                "id": "go",
-                "label": "右侧的她",
-                "x": 69,
-                "y": 60,
-                "icon": "touch"
-              }
-            ],
-            "hint": "点击右侧的她，查看下一步"
-          },
-          "note": "现图为表白时迟疑的姿态；摇头与后退需后续动画表达。",
-          "reference": false,
-          "pair": false
-        },
         {
           "id": "running_medal",
           "title": "运动会跑步与银牌",
@@ -869,10 +863,10 @@ window.STORY_DATA = {
         {
           "id": "photo_start",
           "title": "留下合照前，两人分站两侧",
-          "art": "S03_start",
+          "art": null,
           "fact": "这次运动会的合照，是你们第一张双人合照。",
-          "action": "将来：两人先侧身面对彼此，再往中间走。",
-          "response": "双方相互靠近。",
+          "action": "两人从两侧走向彼此，站稳后转向镜头，沿用用户提供视频中的连续动作。",
+          "response": "双方靠近并肩站好，等待拍照。",
           "change": "第一次共同留影。",
           "interaction": {
             "type": "drag",
@@ -887,43 +881,20 @@ window.STORY_DATA = {
                 "icon": "frame"
               }
             ],
-            "hint": "把相机拖进取景框；也可先点道具，再点目标"
+            "hint": "把相机拖进取景框开始播放；也可先点相机，再点取景框。"
           },
-          "note": "最新起始图已通过；相机只作交互图标，不新增摄影者事实。",
+          "note": "2026年12月12日按用户要求接入《合照走到一起.mp4》。原片首帧静止，保留相机拖入取景框互动；拖放成功后播放完整静音视频。删除独立面对面过程页及其按钮，播完直接进入原相机合照界面，点击快门拍照。",
           "reference": false,
-          "pair": false
-        },
-        {
-          "id": "photo_mid",
-          "title": "侧身朝向彼此",
-          "art": "S03_mid",
-          "fact": "同一次合照的过程，不能作为第二次合照。",
-          "action": "她朝右、你朝左，身体和鞋尖沿行进方向。",
-          "response": "相遇后站稳，再转向镜头。",
-          "change": "从两侧走到一起。",
-          "interaction": {
-            "type": "dual",
-            "targets": [
-              {
-                "id": "left",
-                "label": "左侧的她",
-                "x": 38,
-                "y": 61,
-                "icon": "touch"
-              },
-              {
-                "id": "right",
-                "label": "右侧的他",
-                "x": 63,
-                "y": 61,
-                "icon": "touch"
-              }
-            ],
-            "hint": "依次点击左侧的她和右侧的他，查看下一步"
-          },
-          "note": "过程图已通过；当前只切换静态关键姿态，不模拟走路。",
-          "reference": false,
-          "pair": false
+          "pair": false,
+          "video": {
+            "src": "assets/video/S03-photo-together-20261212.mp4",
+            "poster": "assets/video/S03-photo-together-20261212-poster.jpg",
+            "muted": true,
+            "autoplay": false,
+            "duration_seconds": 10.078549,
+            "approved_for_use": true,
+            "end_behavior": "advance"
+          }
         },
         {
           "id": "photo",
@@ -949,70 +920,36 @@ window.STORY_DATA = {
           "note": "静态合照候选图；不把候选入网页视为动作通过。",
           "reference": false,
           "pair": false
+        },
+        {
+          "id": "photo_school",
+          "title": "校园里的合照",
+          "art": "S03_school_photo_20261212",
+          "fact": "按用户指定在现有首次合照后加入这幅校园合照，不另行推定拍摄日期。",
+          "action": "点击相机快门，为这幅合照完成拍摄。",
+          "response": "两人保持图中并肩站位。",
+          "change": "补充校园合照回忆，再进入后续剧情。",
+          "interaction": {
+            "type": "camera",
+            "targets": [
+              {
+                "id": "shutter",
+                "label": "按下相机快门",
+                "x": 83.9,
+                "y": 9.4,
+                "icon": "camera"
+              }
+            ],
+            "hint": "点击相机右上方快门拍摄，完成后从右向左滑动进入下一处。"
+          },
+          "note": "2026年12月12日用户要求图二接在原相机合照页后，也加入拍照互动；使用已定位的1920×1080原图，无白边，不裁切、不重绘。",
+          "reference": false,
+          "pair": false
         }
       ],
       "covered_beats": [
         "running",
         "medal"
-      ]
-    },
-    {
-      "id": "S04",
-      "title": "学习着，也重新靠近",
-      "group": "慢慢靠近",
-      "summary": "联系减少时各自学习；后来她重新联系，表达喜欢，约定高考后在一起。",
-      "notes": "校园绕远路已删除。QQ匿名猜身份的细节，目前不能靠静态画面讲清楚。",
-      "beats": [
-        {
-          "id": "study",
-          "title": "各自认真学习",
-          "art": "S04_01",
-          "fact": "第一次表白与她重新表达喜欢之间，你们没怎么联系，双方都在学习。",
-          "action": "你翻书，她落笔。",
-          "response": "各自专注，不强行跨屏回应。",
-          "change": "时间在独立生活中经过。",
-          "interaction": {
-            "type": "tap",
-            "targets": [
-              {
-                "id": "go",
-                "label": "她手边的手机",
-                "x": 76,
-                "y": 79,
-                "icon": "phone"
-              }
-            ],
-            "hint": "点击她手边的手机，查看下一步"
-          },
-          "note": "",
-          "reference": false,
-          "pair": false
-        },
-        {
-          "id": "recontact",
-          "title": "她重新表达喜欢",
-          "art": "S04_02",
-          "fact": "她通过QQ匿名联系表达喜欢，你猜出是她；约定高考之后谈恋爱。",
-          "action": "她拿起手机主动联系。",
-          "response": "你坐直回复，她看见后向前倾。",
-          "change": "从单向好感转为互相确认。",
-          "interaction": {
-            "type": "tap",
-            "targets": [
-              {
-                "id": "go",
-                "label": "左侧的他",
-                "x": 28,
-                "y": 65,
-                "icon": "touch"
-              }
-            ],
-            "hint": "点击左侧的他，查看下一步"
-          },
-          "note": "“匿名猜身份”和“高考后在一起”的具体内容待后续叙事处理；本轮不擅自添加文字选项。",
-          "reference": false,
-          "pair": false
-        }
       ]
     },
     {
@@ -1025,101 +962,68 @@ window.STORY_DATA = {
         {
           "id": "hiding",
           "title": "她藏在车站附近",
-          "art": "S05_hiding_20261208",
+          "art": null,
+          "video": {
+            "src": "assets/video/S05-hiding-gate.mp4",
+            "poster": "assets/video/S05-hiding-gate-poster.jpg",
+            "muted": true,
+            "duration_seconds": 8.095,
+            "autoplay": true,
+            "gate_seconds": 2,
+            "approved_for_use": true
+          },
           "fact": "高考后她提前联系共同好友约你出来，自己藏在车站附近等你。",
-          "action": "她在柱子另一侧等待，你沿人行道走近。",
-          "response": "你尚未发现她。",
-          "change": "为突然相见留出一刻期待。",
+          "action": "她在柱子另一侧等待，你沿人行道走近；视频前两秒后暂停。",
+          "response": "点击她后，她突然出现，你被吓到。",
+          "change": "从等待变成真实相见。",
           "interaction": {
-            "type": "tap",
+            "type": "tap-play",
             "targets": [
               {
                 "id": "go",
                 "label": "柱后藏着的她",
                 "x": 88,
-                "y": 54,
+                "y": 61,
                 "icon": "touch"
               }
             ],
-            "hint": "点击柱后藏着的她，查看下一步"
+            "hint": "视频在两秒处暂停后，点击女孩身上的手指按钮继续播放。"
           },
-          "note": "用户2026年12月7日更正地点为车站附近；柱子位置、站点外观与便服细节为导演演绎。点击后切换惊喜现身图。",
-          "reference": false,
-          "pair": false
-        },
-        {
-          "id": "surprise",
-          "title": "车站附近的惊喜",
-          "art": "S05_surprise_20261208",
-          "fact": "她在车站附近等你，突然出现，之后你们一起出去玩。",
-          "action": "她从柱后出现，招手示意。",
-          "response": "你吃惊，随后放松并跟上。",
-          "change": "从约定走向真实相聚。",
-          "interaction": {
-            "type": "tap",
-            "targets": [
-              {
-                "id": "go",
-                "label": "惊喜的他",
-                "x": 33,
-                "y": 55,
-                "icon": "touch"
-              }
-            ],
-            "hint": "点击惊喜的他，查看下一步"
-          },
-          "note": "与上一幅保持同一场景、便服和发型；当前切换静态关键姿态，连续现身动作待视频。",
+          "note": "2026年12月12日：进入后自动播放，开头不显示点击按钮；约两秒暂停后在女孩身上显示手指按钮，点击后从暂停处继续，按钮消失，播完进入K歌舱。",
           "reference": false,
           "pair": false
         },
         {
           "id": "booth",
           "title": "商场里的小K歌舱",
-          "art": "S05_booth_20261208",
+          "art": null,
+          "video": {
+            "src": "assets/video/S05-booth-confess.mp4",
+            "poster": "assets/video/S05-booth-confess-poster.jpg",
+            "muted": true,
+            "autoplay": false,
+            "duration_seconds": 10.079,
+            "approved_for_use": true
+          },
           "fact": "你们逛商场，进入付费几分钟的独立K歌舱。",
-          "action": "两人进入小舱，你放稳话筒后转向她。",
-          "response": "她看着你。",
-          "change": "准备再次表达喜欢。",
+          "action": "视频：你在舱内开口表白，淡紫色半透明心形浮现。",
+          "response": "她眯眼笑、点头接受，两人都开心。",
+          "change": "两人正式在一起。",
           "interaction": {
-            "type": "tap",
+            "type": "tap-play",
             "targets": [
               {
                 "id": "go",
-                "label": "左侧的他",
+                "label": "点击心形，播放表白视频",
                 "x": 38,
                 "y": 57,
-                "icon": "touch"
+                "icon": "heart"
               }
             ],
-            "hint": "点击左侧的他，查看下一步"
+            "hint": "点击男生身上的心形，播放表白视频。"
           },
-          "note": "使用重绘的商场独立小舱，便服、发型和眼镜与车站场景一致；具体布局属导演演绎。",
+          "note": "2026年12月12日：视频首帧静止，点击男生身上的心形后播放；已删除原接受表白静态页，播完直接进入长隆暑假视频。",
           "reference": false,
-          "pair": false
-        },
-        {
-          "id": "accepted",
-          "title": "这次，她接受了",
-          "art": "S05_booth_20261208",
-          "fact": "你在舱内表白，她接受，你们正式在一起。",
-          "action": "你松开紧握的手。",
-          "response": "她点头、坐近，你放松回应。",
-          "change": "关系正式确定。",
-          "interaction": {
-            "type": "tap",
-            "targets": [
-              {
-                "id": "go",
-                "label": "右侧的她",
-                "x": 66,
-                "y": 58,
-                "icon": "touch"
-              }
-            ],
-            "hint": "点击右侧的她，查看下一步"
-          },
-          "note": "沿用本轮舱内图；接受表白的连续动作待视频，静态接入不代表人物动作已完成。",
-          "reference": true,
           "pair": false
         }
       ]
@@ -1372,7 +1276,7 @@ window.STORY_DATA = {
       "title": "再次分开，继续生活",
       "group": "隔着距离",
       "summary": "出游后又回到异地，情绪逐渐低落；分手面谈未能挽回，之后各自生活。",
-      "notes": "不增加争吵、故意不接电话或冷暴力。这里不以字幕证明分开了两年或双方的思念。 成片覆盖到搭模型与各自学习；电脑制图与备考未出现在片中，保留cad静态节点。",
+      "notes": "不增加争吵、故意不接电话或冷暴力。这里不以字幕证明分开了两年或双方的思念。 成片覆盖到搭模型与各自学习；电脑制图与备考未出现在片中，本轮已删除单独的制图与备考静态页。",
       "beats": [
         {
           "id": "distance_video",
@@ -1403,38 +1307,6 @@ window.STORY_DATA = {
             "talk",
             "model"
           ]
-        },
-        {
-          "id": "cad",
-          "title": "制图与备考",
-          "art": "S08_04",
-          "fact": "你使用电脑制图；她也学习、考教师资格证。",
-          "action": "你操作电脑制图。",
-          "response": "她翻书、写笔记。",
-          "change": "独立生活为后来的重逢留出时间。",
-          "interaction": {
-            "type": "dual",
-            "targets": [
-              {
-                "id": "left",
-                "label": "左侧的他",
-                "x": 28,
-                "y": 60,
-                "icon": "touch"
-              },
-              {
-                "id": "right",
-                "label": "右侧的她",
-                "x": 74,
-                "y": 60,
-                "icon": "touch"
-              }
-            ],
-            "hint": "依次点击左侧的他和右侧的她，查看下一步"
-          },
-          "note": "不恢复已删除的骑车及独自逛商场情节。",
-          "reference": false,
-          "pair": false
         }
       ],
       "covered_beats": [
@@ -1712,12 +1584,12 @@ window.STORY_DATA = {
       "title": "同一个家，彼此的毕业",
       "group": "重新在一起",
       "summary": "她实习租房时，你还在读五年制建筑学，搬去一起住；后来陪伴彼此毕业。",
-      "notes": "已接入首次同居与共同学习新图，普通出租屋布局和衣着为导演演绎。现在米色沙发住处仍只在S14使用。",
+      "notes": "合租进门视频播完直接进入毕业过场；已删除单独坐下看书页。普通出租屋布局和衣着为导演演绎，现在米色沙发住处仍只在S14使用。",
       "beats": [
         {
           "id": "home",
           "title": "第一次一起住",
-          "art": "S10_home_20261208",
+          "art": null,
           "fact": "她在实习工作时找出租屋；你还在读书，也过去一起住。",
           "action": "演绎：你带包和书进门，她为你的东西腾位置。",
           "response": "你把书放下，她接纳你的日常。",
@@ -1735,36 +1607,20 @@ window.STORY_DATA = {
                 "icon": "plus"
               }
             ],
-            "hint": "把书本拖进桌面位置；也可先点道具，再点目标"
+            "hint": "把书本拖到桌面开始播放；也可先点书本，再点桌面。"
           },
-          "note": "2026年12月8日用户要求接入新图；书本放置动作与房间格局为演绎。把书本图标放到桌面进入共同学习。",
+          "note": "2026年12月12日用户要求接入《合租进门.mp4》。入场停留在原视频首帧，保留书本拖到桌面的互动；拖放成功后原地播放，也支持先点书本再点桌面。播完直接进入“毕业喽！”过场页。",
           "reference": false,
-          "pair": false
-        },
-        {
-          "id": "shared_study",
-          "title": "共同生活，也共同学习",
-          "art": "S10_study_20261208",
-          "fact": "复合后一起生活、学习、夜聊。",
-          "action": "演绎：你放好书，她把学习材料放在旁边。",
-          "response": "两人在同一张桌边坐下。",
-          "change": "建立稳定日常。",
-          "interaction": {
-            "type": "tap",
-            "targets": [
-              {
-                "id": "go",
-                "label": "桌上的书本",
-                "x": 58,
-                "y": 58,
-                "icon": "book"
-              }
-            ],
-            "hint": "点击桌上的书本，查看下一步"
-          },
-          "note": "保持上一幅房间与服装，已补共同学习图；夜聊不加入人物语音或未经确认的话语。",
-          "reference": false,
-          "pair": false
+          "pair": false,
+          "video": {
+            "src": "assets/video/S10-home-entry-20261212.mp4",
+            "poster": "assets/video/S10-home-entry-20261212-poster.jpg",
+            "muted": true,
+            "autoplay": false,
+            "duration_seconds": 10.078549,
+            "approved_for_use": true,
+            "end_behavior": "advance"
+          }
         },
         {
           "id": "graduation_card",
@@ -2342,7 +2198,7 @@ window.STORY_DATA = {
       "title": "回到现在的家",
       "group": "把日子过在一起",
       "summary": "放稳包，照顾百万，牵手轻靠。画面留在这里，现场由你开口。",
-      "notes": "用户2026年12月6日提供整段S14视频并要求接入；保留原时长与完整画面，默认静音，播完保持末帧，不自动跳转或重播。",
+      "notes": "最后视频静音播放，结束进入用户指定的主题图停留；背景音乐持续循环。",
       "beats": [
         {
           "id": "intro_card",
@@ -2369,13 +2225,13 @@ window.STORY_DATA = {
           "fact": "现在共同居住的家，一起照顾百万，牵手轻靠。",
           "action": "放稳包、一起照顾百万、牵手并轻靠，沿用用户成片的连续演出。",
           "response": "她转向你、一起照顾百万并牵手轻靠。",
-          "change": "画面停留，由现场的男主开口。",
+          "change": "播放结束后显示主题图，由现场男主接话。",
           "interaction": {
             "type": "video",
             "targets": [],
-            "hint": "点击播放，播完保持最后画面。"
+            "hint": "进入后自动播放，播完显示首尾主题图。"
           },
-          "note": "用户提供的成片约11秒，未按原计划20秒拉伸；末帧持续停留。",
+          "note": "原视频完整静音播放，结束后进入首尾主题图并停留，背景音乐继续。",
           "reference": false,
           "pair": false,
           "video": {
@@ -2384,9 +2240,25 @@ window.STORY_DATA = {
             "muted": true,
             "duration_seconds": 11.017,
             "approved_for_use": true,
-            "end_behavior": "hold",
-            "end_poster": "assets/video/S14-home-last-frame.png"
+            "end_behavior": "advance"
           }
+        },
+        {
+          "id": "closing_card",
+          "title": "故事仍在继续",
+          "art": "CARD01_bookends_20261212",
+          "fact": "用户指定首尾使用同一张图片。",
+          "action": "最后一段视频结束后显示主题图并保持。",
+          "response": "由现场的男主继续表达。",
+          "change": "从网页故事交接到现场。",
+          "interaction": {
+            "type": "hold",
+            "targets": [],
+            "hint": "画面停留在这里，背景音乐继续循环。"
+          },
+          "note": "2026年12月12日用户指定首尾图，使用完整原图。",
+          "reference": false,
+          "pair": false
         }
       ],
       "covered_beats": [
@@ -2420,6 +2292,7 @@ window.STORY_DATA = {
     },
     "scenes": [
       "S03/photo",
+      "S03/photo_school",
       "S10/her_graduation",
       "S10/his_graduation",
       "S11/flowers",
@@ -2438,11 +2311,21 @@ window.STORY_DATA = {
   },
   "transitionCards": [
     {
+      "number": 0,
+      "asset_id": "CARD01_bookends_20261212",
+      "title": "故事开始",
+      "chapter": "S01",
+      "beat_id": "opening_card",
+      "before_beat": "growth",
+      "autoplay_next": false,
+      "source": "03_人物场景与动作素材/首尾图与BGM_20261212/首尾图_用户原图.png"
+    },
+    {
       "number": 1,
       "asset_id": "CARD01_growth",
       "title": "我们长大啦！",
       "chapter": "S01",
-      "beat_id": "opening_card",
+      "beat_id": "growth_card",
       "before_beat": "growth",
       "autoplay_next": true,
       "source": "03_人物场景与动作素材/七张过场图_20261206/01_CARD01_growth_用户原图.png"
@@ -2517,5 +2400,13 @@ window.STORY_DATA = {
   ],
   "referenceOnly": [
     "S03_05"
-  ]
+  ],
+  "backgroundMusic": {
+    "src": "assets/audio/A-Thousand-Years-20261212.mp3",
+    "title": "Christina Perri - A Thousand Years",
+    "loop": true,
+    "volume": 0.45,
+    "source": "03_人物场景与动作素材/首尾图与BGM_20261212/Christina Perri - A Thousand Years.mp3",
+    "sha256": "b38b4f14adcd69617f972cae77ba6074df8dc4488f42f5ca6dd907a38291f423"
+  }
 };

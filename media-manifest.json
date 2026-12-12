@@ -175,9 +175,70 @@
       720
     ],
     "browser_muted": true,
-    "end_behavior": "hold",
+    "end_behavior": "advance",
     "auto_continue": false,
-    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧",
-    "end_poster": "assets/video/S14-home-last-frame.png"
+    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧"
+  },
+  {
+    "id": "S02_messages_chat",
+    "src": "assets/video/S02-messages-chat-20261212.mp4",
+    "poster": "assets/video/S02-messages-chat-20261212-poster.jpg",
+    "original": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/聊天.mp4",
+    "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/聊天.mp4",
+    "approved_for_use": true,
+    "authorization": "用户要求将S02/messages本页直接换成《聊天.mp4》",
+    "sha256": "a401e7eb92de6cbc85feda7469808767659c0d5e3f4a2c3e20ebc12062a8de08",
+    "exact_copy": true,
+    "duration_seconds": 10.079,
+    "resolution": [
+      1280,
+      720
+    ],
+    "browser_muted": true,
+    "end_behavior": "advance",
+    "autoplay": true,
+    "processing": "MP4逐字节复制，不裁切不变速；首帧海报提取自原视频"
+  },
+  {
+    "id": "S10_home_entry",
+    "src": "assets/video/S10-home-entry-20261212.mp4",
+    "poster": "assets/video/S10-home-entry-20261212-poster.jpg",
+    "muted": true,
+    "autoplay": false,
+    "duration_seconds": 10.078549,
+    "approved_for_use": true,
+    "end_behavior": "advance",
+    "original": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/合租进门.mp4",
+    "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/合租进门.mp4",
+    "authorization": "用户要求用本视频替换S10/home，首帧静止，书本拖放成功后播放",
+    "sha256": "d1459126c2686f6d89d8217a22b5362d9d26291ef202f0df81dd20a406ce6a6b",
+    "exact_copy": true,
+    "resolution": [
+      1280,
+      720
+    ],
+    "browser_muted": true,
+    "processing": "原视频逐字节复制，不裁切不变速；海报由AVFoundation提取原片0秒第一帧"
+  },
+  {
+    "id": "S03_photo_together",
+    "src": "assets/video/S03-photo-together-20261212.mp4",
+    "poster": "assets/video/S03-photo-together-20261212-poster.jpg",
+    "muted": true,
+    "autoplay": false,
+    "duration_seconds": 10.078549,
+    "approved_for_use": true,
+    "end_behavior": "advance",
+    "original": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/合照走到一起.mp4",
+    "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/合照走到一起.mp4",
+    "authorization": "用户要求首帧静止、拖相机播放、播完进入原相机拍照界面",
+    "sha256": "c00585ad58583a018fb34a19f36c3cdb5e350247bcb7ec0c95a2e1adec804e1d",
+    "exact_copy": true,
+    "resolution": [
+      1280,
+      720
+    ],
+    "browser_muted": true,
+    "processing": "原视频逐字节复制，不裁切不变速；0秒首帧海报由AVFoundation提取"
   }
 ]

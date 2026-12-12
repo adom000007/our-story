@@ -45,6 +45,11 @@ svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-wi
 body[data-terminal=true] .picture-controls{opacity:.3}
 body[data-terminal=true] .picture-controls:hover,body[data-terminal=true] .picture-controls:focus-within{opacity:1}
 .image-loading{position:absolute;inset:0;z-index:6;display:grid;place-items:center;background:#e6e9e2de;pointer-events:none}
+.asset-preload{position:absolute;inset:0;z-index:10;background:#090909}
+.asset-preload>img{width:100%;height:100%;object-fit:contain;display:block}
+.asset-progress{position:absolute;left:24%;right:24%;bottom:5%;height:3px;overflow:hidden;border-radius:6px;background:#fff4}
+.asset-progress>span{display:block;width:0;height:100%;background:#ef4438;transition:width .15s linear}
+.asset-retry{position:absolute;left:50%;bottom:4%;transform:translateX(-50%);width:44px;height:44px;display:grid;place-items:center;color:#fffaf1;background:#222;border:1px solid #fff8;border-radius:50%}
 .spinner{width:30px;height:30px;border:2px solid #55756730;border-top-color:#557567;border-radius:50%;animation:spin 1s linear infinite}
 .image-error{height:100%;display:grid;place-content:center;justify-items:center;gap:22px;background:#e6e9e2;color:#849a89}
 .image-error>svg{width:70px;height:70px;stroke-width:.8}
@@ -88,3 +93,11 @@ body[data-terminal=true] .picture-controls:hover,body[data-terminal=true] .pictu
 @keyframes nudge{0%,100%{translate:0 0}30%{translate:-5px 0}65%{translate:5px 0}}
 @media(max-width:600px){#story{padding:8px}.picture-shell{width:min(100%,calc((100svh - 76px)*16/9))}.stage{border-radius:2px}.hotspot{width:38px;height:38px}.hotspot svg{width:20px;height:20px}.drop-target{width:54px;height:46px}.prop{width:43px;height:43px;top:81%;left:12%}.picture-controls{height:60px}.hotspot:not([aria-pressed=true])::after{inset:-4px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* The confession video starts from a heart-shaped control. */
+.hotspot.heart-hotspot{width:56px;height:56px;background:transparent;border:0;border-radius:0;box-shadow:none;color:#9870b2}
+.hotspot.heart-hotspot::after{display:none}
+.hotspot.heart-hotspot svg{width:100%;height:100%;fill:#dfc5ef;stroke:currentColor;stroke-width:1.2;filter:drop-shadow(0 2px 4px #3b254b55)}
+.hotspot.heart-hotspot:hover{background:transparent;box-shadow:none;color:#80549e}
+.hotspot.heart-hotspot:hover svg{fill:#ead8f5}
+@media(max-width:600px){.hotspot.heart-hotspot{width:44px;height:44px}}
