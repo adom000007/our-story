@@ -48,6 +48,9 @@ body[data-terminal=true] .picture-controls:hover,body[data-terminal=true] .pictu
 .asset-preload{position:absolute;inset:0;z-index:10;background:#090909}
 .asset-preload>img{width:100%;height:100%;object-fit:contain;display:block}
 .asset-progress{position:absolute;left:24%;right:24%;bottom:5%;height:3px;overflow:hidden;border-radius:6px;background:#fff4}
+.asset-progress::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,#fff6,transparent);width:18%;animation:preload-activity 1.8s linear infinite}
+@keyframes preload-activity{from{transform:translateX(-100%)}to{transform:translateX(660%)}}
+@media(prefers-reduced-motion:reduce){.asset-progress::after{animation:none;display:none}}
 .asset-progress>span{display:block;width:0;height:100%;background:#ef4438;transition:width .15s linear}
 .asset-retry{position:absolute;left:50%;bottom:4%;transform:translateX(-50%);width:44px;height:44px;display:grid;place-items:center;color:#fffaf1;background:#222;border:1px solid #fff8;border-radius:50%}
 .spinner{width:30px;height:30px;border:2px solid #55756730;border-top-color:#557567;border-radius:50%;animation:spin 1s linear infinite}

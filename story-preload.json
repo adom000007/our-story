@@ -1,353 +1,353 @@
 {
   "version": 1,
-  "total_bytes": 297046308,
+  "total_bytes": 64599925,
   "assets": [
     {
-      "src": "assets/CARD01_bookends_20261212.png",
-      "bytes": 243822,
-      "sha256": "5f01580f40b3d7b6f997742be186f5051e903a60a7af933a3b1d89c1752fd513",
-      "type": "image/png"
+      "src": "assets/web-20261212/CARD01_bookends_20261212.webp",
+      "bytes": 79390,
+      "sha256": "cb5a771908df7af1a479bbda3ca0f95ce2727ca099436a8a16397205f308bd49",
+      "type": "image/webp"
     },
     {
-      "src": "assets/audio/A-Thousand-Years-20261212.mp3",
-      "bytes": 11420357,
-      "sha256": "b38b4f14adcd69617f972cae77ba6074df8dc4488f42f5ca6dd907a38291f423",
+      "src": "assets/web-20261212/A-Thousand-Years-20261212.mp3",
+      "bytes": 6845078,
+      "sha256": "738e8c84c0624293db2bab0334bbb8ae434f50cc4e92dbcd1c3ababd15ea1fb9",
       "type": "audio/mpeg"
     },
     {
-      "src": "assets/travel-camera/SonyA6000.png",
-      "bytes": 1405671,
-      "sha256": "927f770a16d9821ac363f7822017711f2ebfdb6304eb2421d4c1edbff7cae2bb",
-      "type": "image/png"
+      "src": "assets/web-20261212/SonyA6000.webp",
+      "bytes": 866658,
+      "sha256": "c2ede115c788d3490bf25008f15ac2e6d23f3a43f0c06c0e0426348ec73b5881",
+      "type": "image/webp"
     },
     {
-      "src": "assets/CARD01_growth.png",
-      "bytes": 1895339,
-      "sha256": "ebee396871230628162eae8f76dad325a4e0f6cf3451214a2e933206411ce57c",
-      "type": "image/png"
+      "src": "assets/web-20261212/CARD01_growth.webp",
+      "bytes": 67134,
+      "sha256": "e1ce6474d7c229056091b52b57177aa9264ea422da1c2122c346f16da0174d27",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S01-growth-v2-20261206-poster.jpg",
-      "bytes": 84259,
-      "sha256": "8a32dd09cf93c210e63ac95290c928a288fe0dddf2d303f8ae46f4b02eb4c2c5",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S01-growth-v2-20261206-poster.webp",
+      "bytes": 48048,
+      "sha256": "143482ab51a925331fe471a9f4bc533e900b87130f8a2cedd70b21744b90c02a",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S01-growth-v2-20261206.mp4",
-      "bytes": 10799537,
-      "sha256": "46c3f951672db70998d5ae698cf78530632c4e6316f924bbfe854b8add6c21ff",
+      "src": "assets/web-20261212/S01-growth-v2-20261206.mp4",
+      "bytes": 2231379,
+      "sha256": "0e1903e45aa7592659cc4ecece85ab4a4cdc4634e2883ae3a9af9d72136cafef",
       "type": "video/mp4"
     },
     {
-      "src": "assets/CARD02_hello.png",
-      "bytes": 2126927,
-      "sha256": "dd38c32ea9ac338b54eaad985fc260625a4067ab1f2c8583317f9e3f355dfdd4",
-      "type": "image/png"
+      "src": "assets/web-20261212/CARD02_hello.webp",
+      "bytes": 73620,
+      "sha256": "1af808deb2be745abda8f9b719b8da28972a089caf60ec03c0712a44bad4e7ed",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S02-class-first-meet-poster.jpg",
-      "bytes": 306080,
-      "sha256": "3a4222d341f953f93af1553b1bd5771fb759176788ab9dba67c9768460567f09",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S02-class-first-meet-poster.webp",
+      "bytes": 168598,
+      "sha256": "ebc2022c8131d2dd5922c4e34735d76a9868cbc912c61e081294d8954ee36beb",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S02-class-first-meet.mp4",
-      "bytes": 12452642,
-      "sha256": "086ce7f3fc83c32aa4c3f8d13f5765496284c38ee35b2ab3799bf49022b9e424",
+      "src": "assets/web-20261212/S02-class-first-meet.mp4",
+      "bytes": 2457365,
+      "sha256": "44ded5ace4c9ef5e00918b7ef11f7c269474400ca41eca05a849cddb56fb3f81",
       "type": "video/mp4"
     },
     {
-      "src": "assets/video/S02-haircut-tap-poster.jpg",
-      "bytes": 312405,
-      "sha256": "8257118dc891c6263f833a1d3d071b549e1bbdc01e38f75b3dda4a858ecd0f46",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S02-haircut-tap-poster.webp",
+      "bytes": 167072,
+      "sha256": "73c24efccf859709b7f29edbfbe15b73f0bbff325a942311f96b7e0ded14e0dc",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S02-haircut-tap.mp4",
-      "bytes": 10787965,
-      "sha256": "6ca43a0f5009ef7d998b493efd863ecc3225bfc04e870c06d79f0e3a6e307d88",
+      "src": "assets/web-20261212/S02-haircut-tap.mp4",
+      "bytes": 1619762,
+      "sha256": "44bb30a6f1eb1d7499e49236290bca6d08b6ebfdc7cfdffb0c4757e2589fa5b0",
       "type": "video/mp4"
     },
     {
-      "src": "assets/video/S02-messages-chat-20261212-poster.jpg",
-      "bytes": 321052,
-      "sha256": "878fc44c6ff8bbd2ad97f8727f5894bad627c5be0fae422cd84f8dd2670a28d8",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S02-messages-chat-20261212-poster.webp",
+      "bytes": 173036,
+      "sha256": "9add564a52c3ec1914d7f8d47822af1c45dcef8bcbd78fab6d27138eb92eab16",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S02-messages-chat-20261212.mp4",
-      "bytes": 13408894,
-      "sha256": "a401e7eb92de6cbc85feda7469808767659c0d5e3f4a2c3e20ebc12062a8de08",
+      "src": "assets/web-20261212/S02-messages-chat-20261212.mp4",
+      "bytes": 1986019,
+      "sha256": "30b668ab8056053d4fe98e232208369ade5672954ee15d6ee9d64778be42e75a",
       "type": "video/mp4"
     },
     {
-      "src": "assets/video/S03-running-medal-849c50e085-poster.jpg",
-      "bytes": 348506,
-      "sha256": "12541444330147a8349546cbfaf9368b9513c82d5e74cbec3a1d77ba5c0b4aa5",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S03-running-medal-849c50e085-poster.webp",
+      "bytes": 265780,
+      "sha256": "e08f4884074694e47c72f1fbff374b8b6c83e4902f6f31bfb1b27148d81b5b6b",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S03-running-medal-849c50e085.mp4",
-      "bytes": 20756465,
-      "sha256": "849c50e0856335ca30ed353000ebca252e3838983de38fced13c132c49faf1be",
+      "src": "assets/web-20261212/S03-running-medal-849c50e085.mp4",
+      "bytes": 3821008,
+      "sha256": "be1ec7157aa9f6bb33ee4f9355af26fd8e31b329d758d48bcc33fee6019a34d9",
       "type": "video/mp4"
     },
     {
-      "src": "assets/video/S03-photo-together-20261212-poster.jpg",
-      "bytes": 415008,
-      "sha256": "2288bc17ef55eb40c6c0ddc707ee5b7cf2552eebd8466c48d4ed2ebac899ad6a",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S03-photo-together-20261212-poster.webp",
+      "bytes": 263870,
+      "sha256": "af1439eb4a374a965a4aa277aab8784487b58c8ef2f3832ba613f07822bb7c86",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S03-photo-together-20261212.mp4",
-      "bytes": 19004870,
-      "sha256": "c00585ad58583a018fb34a19f36c3cdb5e350247bcb7ec0c95a2e1adec804e1d",
+      "src": "assets/web-20261212/S03-photo-together-20261212.mp4",
+      "bytes": 2860187,
+      "sha256": "904bc68d10c816f8fd09cb04784088e57baa461643d8801fa95a2d8f1cb5b7e9",
       "type": "video/mp4"
     },
     {
-      "src": "assets/S03_06.jpg",
-      "bytes": 952549,
-      "sha256": "87ba0f6215c7b30c150fab9ebd022798bb1f86cb80feb983e5a7409adc696252",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S03_06.webp",
+      "bytes": 669936,
+      "sha256": "a9c65c2cdff6bde774c696176d789f800a7e2c91a4ec0d101aad73e62299af53",
+      "type": "image/webp"
     },
     {
-      "src": "assets/S03_school_photo_20261212.png",
-      "bytes": 3041234,
-      "sha256": "ce2a99583c2c13e15a579439ed64e2abd858d849df74e65d710154f6c9ade441",
-      "type": "image/png"
+      "src": "assets/web-20261212/S03_school_photo_20261212.webp",
+      "bytes": 387670,
+      "sha256": "bb911d9d34915c231939c4b39cc7de322146aef8b332d2cb2b106adcbfff2a05",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S05-hiding-gate-poster.jpg",
-      "bytes": 441446,
-      "sha256": "e52d6e4a2b58c7c662dc82effe873809a32bd056c78f9dafd4b1f48346925c5e",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S05-hiding-gate-poster.webp",
+      "bytes": 259516,
+      "sha256": "eb65ecd292cb986b96414acacfd6224b6ad50b78a6d94f0793d398bc5260e4a0",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S05-hiding-gate.mp4",
-      "bytes": 9990792,
-      "sha256": "a89ebdd8f5dcbed0e6342f18c4b294b655b2eb3134e02a3915d035796bc589ed",
+      "src": "assets/web-20261212/S05-hiding-gate.mp4",
+      "bytes": 1918678,
+      "sha256": "d8ea5f0d4a0713ecc2e973660509e08dbf9a34362d452b57516c9c21d2ea308f",
       "type": "video/mp4"
     },
     {
-      "src": "assets/video/S05-booth-confess-poster.jpg",
-      "bytes": 304269,
-      "sha256": "e9c6fa65d49656de7a593c3c0790a019c48aa1b46accdca317e954cbb4420a4c",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S05-booth-confess-poster.webp",
+      "bytes": 150228,
+      "sha256": "f16e0dce963d228dff442e0fc30f82e880667d296e89cf3e3c7ccc0e2156c4fc",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S05-booth-confess.mp4",
-      "bytes": 8445085,
-      "sha256": "11d0ad69204d38ce511eb3c2a88035f8c6f6c67fc2db0c750d3784c5ecf09645",
+      "src": "assets/web-20261212/S05-booth-confess.mp4",
+      "bytes": 1252826,
+      "sha256": "5a143f3441a80505d45c5608faac5c47f9cc2b8a42aa06df9d300f52cc1896a0",
       "type": "video/mp4"
     },
     {
-      "src": "assets/video/S06-summer-poster.jpg",
-      "bytes": 333384,
-      "sha256": "ebddb565073aff4ec436673b0527e27ca1b6d05067a32e7742dd5d05891581c0",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S06-summer-poster.webp",
+      "bytes": 248596,
+      "sha256": "865245a02f9ace783863bead2e2580561a5724bbb46df1328145c547459738df",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S06-summer.mp4",
-      "bytes": 16847099,
-      "sha256": "755bbdadff6f4a18348dacc24b7451a7bac8eb361a71ab359ad2733050939182",
+      "src": "assets/web-20261212/S06-summer.mp4",
+      "bytes": 2732328,
+      "sha256": "91f43f285fe6c96d62b2f3b13e6207611893b6cca833821c88484f035ac8921f",
       "type": "video/mp4"
     },
     {
-      "src": "assets/video/S06-colleges-poster.jpg",
-      "bytes": 340260,
-      "sha256": "fb367dda250d4f9b9d52054bb0d0fff24a6534788dfa812a789e72fcfc0721de",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S06-colleges-poster.webp",
+      "bytes": 247982,
+      "sha256": "8c54e5fb7ee8fd7a8d3405e89bf5dfd570a3e2d47d79ff52ed8e3ea428ae1346",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S06-colleges.mp4",
-      "bytes": 17943396,
-      "sha256": "ab88171197806869e4f5e3476a7ca1fda16bc854bef73cc726e40dde04168daa",
+      "src": "assets/web-20261212/S06-colleges.mp4",
+      "bytes": 2936381,
+      "sha256": "d7e3fc0d55eebfe5bb765e20461f7bd325dd9cf4af82deb2a1a0d0f7840c2787",
       "type": "video/mp4"
     },
     {
-      "src": "assets/CARD03_distance.png",
-      "bytes": 2192298,
-      "sha256": "f94ea0d8948bfc08f936fd10bfa729d3e8b2e7d64fb2c3e8eb13411a8ed7df0e",
-      "type": "image/png"
+      "src": "assets/web-20261212/CARD03_distance.webp",
+      "bytes": 87896,
+      "sha256": "a5f5c735ea931ba5a7a50bec96f85d9900b61e0c958857ccd7ebde5c5af14317",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S07-together-poster.jpg",
-      "bytes": 272338,
-      "sha256": "d013e742b5ed61bf3a0398eaa965d160caa7230d71bc09bdb3fc6e6df8f00e60",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S07-together-poster.webp",
+      "bytes": 190624,
+      "sha256": "28ef2976885fd20174320db00e4e4d8bf931f4c0f82f40bd10372b6d412c257d",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S07-together.mp4",
-      "bytes": 24928637,
-      "sha256": "fbe69779c0d53922d65065bd3cfc25f31e1cc667fbd435578e35a0c9c8f59cb0",
+      "src": "assets/web-20261212/S07-together.mp4",
+      "bytes": 4285510,
+      "sha256": "654595650214d176e5ed40afaf7ced32cb86b8620b167bf5dd34c5f35bdb834f",
       "type": "video/mp4"
     },
     {
-      "src": "assets/video/S08-distance-4c5ffc4eb7-poster.jpg",
-      "bytes": 227717,
-      "sha256": "2177977f394fe65ee1eb94883e4f810e775b9691ecedb33c1d532c1c9b0d4e4a",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S08-distance-4c5ffc4eb7-poster.webp",
+      "bytes": 139778,
+      "sha256": "7587e157d396df43df5fb75e558bd8e763028c2250f55a78ce1e215e8ceaa280",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S08-distance-4c5ffc4eb7.mp4",
-      "bytes": 9864851,
-      "sha256": "4c5ffc4eb7a508a8ba12d8e122d2f4ce591f93dfa24829d157bf9694f2b7b043",
+      "src": "assets/web-20261212/S08-distance-4c5ffc4eb7.mp4",
+      "bytes": 3584766,
+      "sha256": "66976fdcb49ff306979a0973800f17257570c437a4368e8d40c89397ed3f0ede",
       "type": "video/mp4"
     },
     {
-      "src": "assets/video/S09-reunion-8e89f74148-poster.jpg",
-      "bytes": 180825,
-      "sha256": "886b440e36f6883bf75f2ca9197ae0fad1205ecccd5c6514d21ad64b0daaa440",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S09-reunion-8e89f74148-poster.webp",
+      "bytes": 99708,
+      "sha256": "bebdc54c574da05ab54188035bd709ee17c1073021969d916cf8125a5fb1f6d2",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S09-reunion-8e89f74148.mp4",
-      "bytes": 10081879,
-      "sha256": "8e89f7414813f307d092ea62573cff353b3ab170fd29d8fda988228f4c1b6694",
+      "src": "assets/web-20261212/S09-reunion-8e89f74148.mp4",
+      "bytes": 3581223,
+      "sha256": "1cf937271b853d0c50d59ed4c562504e2e7490fa7e6911dc82b7923ac0521ef6",
       "type": "video/mp4"
     },
     {
-      "src": "assets/video/S10-home-entry-20261212-poster.jpg",
-      "bytes": 318708,
-      "sha256": "88d710ced0fbd6552de6a22827e9fac0aaaad982439f7551c04db67346c559c8",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S10-home-entry-20261212-poster.webp",
+      "bytes": 182096,
+      "sha256": "6f110c232ac96aae8fb2cc475ac45eeb08f9a075dc983bcd85fbeaf70371685b",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S10-home-entry-20261212.mp4",
-      "bytes": 14627061,
-      "sha256": "d1459126c2686f6d89d8217a22b5362d9d26291ef202f0df81dd20a406ce6a6b",
+      "src": "assets/web-20261212/S10-home-entry-20261212.mp4",
+      "bytes": 2435557,
+      "sha256": "8df3ffac05d71e03f1b2d8ec321e00fa8b237fd0168852e8d2ea18251ba8960f",
       "type": "video/mp4"
     },
     {
-      "src": "assets/CARD04_graduation.png",
-      "bytes": 1954486,
-      "sha256": "f03c7dc23c728e20b930e8718f1846349ca975fe281e8418a2ddd285b254c2c7",
-      "type": "image/png"
+      "src": "assets/web-20261212/CARD04_graduation.webp",
+      "bytes": 59252,
+      "sha256": "cef945664921c7ff2a7f29345918f1d8c5c7c26abe7907f397b8021e74820018",
+      "type": "image/webp"
     },
     {
-      "src": "assets/S10_01.jpg",
-      "bytes": 842602,
-      "sha256": "e20e196b4a31076f29e69b39c9c7c3e2b0fcab2fa0ba0e0542ca80b245cd2519",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S10_01.webp",
+      "bytes": 536620,
+      "sha256": "82b8bd9cf58b69de47b4767cd1c3a9fd4bc446bc7f9e3a5cc0ace5c1cd22ff79",
+      "type": "image/webp"
     },
     {
-      "src": "assets/S10_02.jpg",
-      "bytes": 1029136,
-      "sha256": "5e0d4a350735e0484760de3ed46998f8a511a96b134251d03be94b5a1000df90",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S10_02.webp",
+      "bytes": 757216,
+      "sha256": "643a6c219e88074f76f0a94d9adaacb8349a642977f8ce00f0c52b782a68c89a",
+      "type": "image/webp"
     },
     {
-      "src": "assets/CARD05_travel.png",
-      "bytes": 2033140,
-      "sha256": "6d7cbd705afbfaaaa45cf5064d5c1c8d61a8433d379f9251d78ce431c62218b1",
-      "type": "image/png"
+      "src": "assets/web-20261212/CARD05_travel.webp",
+      "bytes": 68816,
+      "sha256": "72c449b2cf9269bbe83d3f0972b329a55fd037047d1c21726c1bbc7a98e1e4a1",
+      "type": "image/webp"
     },
     {
-      "src": "assets/S11_01.jpg",
-      "bytes": 1081064,
-      "sha256": "f3f4a97c5afb3168127d37efe045d3a17b277d0efae913f355d421d17132b1a6",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S11_01.webp",
+      "bytes": 763818,
+      "sha256": "aecb32829b451faccfb6eff58193323c3157d7a0506107d484d320ec2d4dd81e",
+      "type": "image/webp"
     },
     {
-      "src": "assets/S11_02.jpg",
-      "bytes": 1079126,
-      "sha256": "39e33d623475c516eb835bd3134278a94597bb63526014a4a7602cca230b8168",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S11_02.webp",
+      "bytes": 760346,
+      "sha256": "012d4e70a34b8a540caa07e3d0b01d65e1878c38b985d3f9958d83f747119b50",
+      "type": "image/webp"
     },
     {
-      "src": "assets/S11_03.jpg",
-      "bytes": 869931,
-      "sha256": "69f12f399ff0c6ffe70b082a28d483ada3fad4b29235aa68ee002d6309436e16",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S11_03.webp",
+      "bytes": 597422,
+      "sha256": "715e020049e370222b80a6f5014f76eb2bbf89b83d3f6fe58061f59b98733845",
+      "type": "image/webp"
     },
     {
-      "src": "assets/S11_04.jpg",
-      "bytes": 912370,
-      "sha256": "aa85200cf3b57ef1de6f7daaeadfdb51f132ef21d3d0f9f20a64aadd67a9825a",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S11_04.webp",
+      "bytes": 629828,
+      "sha256": "3c0bd14fa6b1d82c7f2e2f80ba1c42efb6c0ce2742b3c7af707cf2d7b33112f0",
+      "type": "image/webp"
     },
     {
-      "src": "assets/S11_05.png",
-      "bytes": 3530902,
-      "sha256": "42273253c68d1d921024e74a5f71b15bc70e9f7e6e9836c2363b76b8016f0f57",
-      "type": "image/png"
+      "src": "assets/web-20261212/S11_05.webp",
+      "bytes": 554092,
+      "sha256": "6019d1d93fd84c5d840e21030b9298c1f81fb1511db09a17150517bec1ec9c40",
+      "type": "image/webp"
     },
     {
-      "src": "assets/S11_06.png",
-      "bytes": 2720793,
-      "sha256": "a09a1c7203474b8df1d9cdbb65f8f36a8e2e0bfb04ccbeae433bf7d58855ea0e",
-      "type": "image/png"
+      "src": "assets/web-20261212/S11_06.webp",
+      "bytes": 351778,
+      "sha256": "1ebd434c568f115c01f8eb00f028145e9da82a984177f532f98153cecbc730e7",
+      "type": "image/webp"
     },
     {
-      "src": "assets/S11_07.png",
-      "bytes": 3756411,
-      "sha256": "a4d45eec7b11b98be95b11d44a184d26f153e3ec772feef547f004663ebefb5d",
-      "type": "image/png"
+      "src": "assets/web-20261212/S11_07.webp",
+      "bytes": 634432,
+      "sha256": "0d86b4819faec6acd0ce7adb8f4e42fa0c814d6735ebaf45f4c0a720520e8c6c",
+      "type": "image/webp"
     },
     {
-      "src": "assets/S11_08.png",
-      "bytes": 3425598,
-      "sha256": "d4cea2c9735c7ad230d31873e24652c062aeb2107bd188f905425b76bef0f1ed",
-      "type": "image/png"
+      "src": "assets/web-20261212/S11_08.webp",
+      "bytes": 538478,
+      "sha256": "0e90cb135a7c9b777f4db4399bf4f6cd5f179df34217579344cf324620115320",
+      "type": "image/webp"
     },
     {
-      "src": "assets/S12_01.jpg",
-      "bytes": 833843,
-      "sha256": "688e48b71f55195788799a88ff7bda6df660820a22e51e5cde023f3b1d9ac4ea",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S12_01.webp",
+      "bytes": 603954,
+      "sha256": "d67e23c48f27570463ee2c6f86d11a862a7f80301f03db4b91313634970ea7f8",
+      "type": "image/webp"
     },
     {
-      "src": "assets/S12_02.jpg",
-      "bytes": 733250,
-      "sha256": "e5c21ceecf8a15101684bd25bd633c6c4132785e6ed60211e5b1a0d494bff274",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S12_02.webp",
+      "bytes": 470534,
+      "sha256": "8864eac94b6f2a8f4859f8c773205c312d5699db7c77c944382795f0cd0fc110",
+      "type": "image/webp"
     },
     {
-      "src": "assets/S12_03.jpg",
-      "bytes": 930526,
-      "sha256": "879e7bb1ef78119cd6e768823ca326cf23981935618263523457b3719c5ed6c9",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S12_03.webp",
+      "bytes": 662106,
+      "sha256": "000e75ffcd2f4e598511a9e125c9bcea07b86f80f0c0c7140caf61377a2e4e4d",
+      "type": "image/webp"
     },
     {
-      "src": "assets/S12_04.jpg",
-      "bytes": 844587,
-      "sha256": "9dd3b8961a72077b9cf50738b3d99fa7ce6c699b79d9d25b6aef38844d062df4",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S12_04.webp",
+      "bytes": 571756,
+      "sha256": "d15ae45fc3ff603a64fe615814e30554d97ffb4d741093118f5f69ae246734c1",
+      "type": "image/webp"
     },
     {
-      "src": "assets/CARD06_million.png",
-      "bytes": 2030902,
-      "sha256": "e251c0187296aaf75a01405c955aad54f57943865e03f5c797283e56bdde7472",
-      "type": "image/png"
+      "src": "assets/web-20261212/CARD06_million.webp",
+      "bytes": 68180,
+      "sha256": "1cd6cfb2d1fcb3934585739dd059186325b2dcc71005b62a9ee31f856a21266b",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S13-daily-poster.jpg",
-      "bytes": 277605,
-      "sha256": "7645e4fdd083fa5f6f9288c05b4168449e51a85ab37d011460c077b17434d72a",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S13-daily-poster.webp",
+      "bytes": 194624,
+      "sha256": "8c369eb303a48819cc620845cb3e3eaa8c35aef14c2d82b78f0bf093afc4b9fe",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S13-daily.mp4",
-      "bytes": 19023595,
-      "sha256": "f3c701dbc5a210f009c4a2b8d433e1808eee2cca5d68ed85012145af28ad75ea",
+      "src": "assets/web-20261212/S13-daily.mp4",
+      "bytes": 3056109,
+      "sha256": "b0bff593842e637ba4010bd2f7ff632275ebc4eec2bc56c43e8ca93dfd2e7ed9",
       "type": "video/mp4"
     },
     {
-      "src": "assets/CARD07_love.png",
-      "bytes": 2149586,
-      "sha256": "f09af1533dee1fdc5a13b3081d63e93e57821c129e94931d0712ce321fb8fcc0",
-      "type": "image/png"
+      "src": "assets/web-20261212/CARD07_love.webp",
+      "bytes": 75780,
+      "sha256": "d1dbb145b093babb00b8ecb2f50af8f537dd7d04b65f933c6470d8ff59cc322a",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S14-home-poster.jpg",
-      "bytes": 256283,
-      "sha256": "62e3e885e2d7ff0e5c981ad7b405623497eeea70707b9b01d8146221e7417f1a",
-      "type": "image/jpeg"
+      "src": "assets/web-20261212/S14-home-poster.webp",
+      "bytes": 182446,
+      "sha256": "09cfa958109abe4bb250cc272e6c5be59c3637c056eaeedb75850c3557217a1d",
+      "type": "image/webp"
     },
     {
-      "src": "assets/video/S14-home.mp4",
-      "bytes": 19306945,
-      "sha256": "674112b560acef2d61b9b2f21325418cf93400806f2cd05868f7890d9d3455ec",
+      "src": "assets/web-20261212/S14-home.mp4",
+      "bytes": 3077035,
+      "sha256": "8bc01ca0f908df900aeaf015a8ba8213cebc7f3aa1d37fcbb7232ea3b0d15809",
       "type": "video/mp4"
     }
   ]

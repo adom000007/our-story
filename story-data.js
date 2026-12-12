@@ -103,7 +103,7 @@ window.STORY_DATA = {
     },
     "S03_06": {
       "id": "S03_06",
-      "src": "assets/S03_06.jpg",
+      "src": "assets/web-20261212/S03_06.webp",
       "thumb": "assets/thumbs/S03_06.jpg",
       "title": "首次双人合照候选构图 B",
       "approved": false,
@@ -274,7 +274,7 @@ window.STORY_DATA = {
     },
     "S10_01": {
       "id": "S10_01",
-      "src": "assets/S10_01.jpg",
+      "src": "assets/web-20261212/S10_01.webp",
       "thumb": "assets/thumbs/S10_01.jpg",
       "title": "陪伴她毕业",
       "approved": false,
@@ -283,7 +283,7 @@ window.STORY_DATA = {
     },
     "S10_02": {
       "id": "S10_02",
-      "src": "assets/S10_02.jpg",
+      "src": "assets/web-20261212/S10_02.webp",
       "thumb": "assets/thumbs/S10_02.jpg",
       "title": "陪伴你毕业",
       "approved": false,
@@ -292,7 +292,7 @@ window.STORY_DATA = {
     },
     "S11_01": {
       "id": "S11_01",
-      "src": "assets/S11_01.jpg",
+      "src": "assets/web-20261212/S11_01.webp",
       "thumb": "assets/thumbs/S11_01.jpg",
       "title": "原有花墙",
       "approved": false,
@@ -301,7 +301,7 @@ window.STORY_DATA = {
     },
     "S11_02": {
       "id": "S11_02",
-      "src": "assets/S11_02.jpg",
+      "src": "assets/web-20261212/S11_02.webp",
       "thumb": "assets/thumbs/S11_02.jpg",
       "title": "原有郴州河滩",
       "approved": false,
@@ -310,7 +310,7 @@ window.STORY_DATA = {
     },
     "S11_03": {
       "id": "S11_03",
-      "src": "assets/S11_03.jpg",
+      "src": "assets/web-20261212/S11_03.webp",
       "thumb": "assets/thumbs/S11_03.jpg",
       "title": "原有莽山",
       "approved": false,
@@ -319,7 +319,7 @@ window.STORY_DATA = {
     },
     "S11_04": {
       "id": "S11_04",
-      "src": "assets/S11_04.jpg",
+      "src": "assets/web-20261212/S11_04.webp",
       "thumb": "assets/thumbs/S11_04.jpg",
       "title": "原有黄果树瀑布",
       "approved": false,
@@ -328,7 +328,7 @@ window.STORY_DATA = {
     },
     "S11_05": {
       "id": "S11_05",
-      "src": "assets/S11_05.png",
+      "src": "assets/web-20261212/S11_05.webp",
       "thumb": "assets/thumbs/S11_05.jpg",
       "title": "周末去阳江（原图裁切16:9）",
       "approved": false,
@@ -337,7 +337,7 @@ window.STORY_DATA = {
     },
     "S11_06": {
       "id": "S11_06",
-      "src": "assets/S11_06.png",
+      "src": "assets/web-20261212/S11_06.webp",
       "thumb": "assets/thumbs/S11_06.jpg",
       "title": "去东莞玩（原图裁切16:9）",
       "approved": false,
@@ -346,7 +346,7 @@ window.STORY_DATA = {
     },
     "S11_07": {
       "id": "S11_07",
-      "src": "assets/S11_07.png",
+      "src": "assets/web-20261212/S11_07.webp",
       "thumb": "assets/thumbs/S11_07.jpg",
       "title": "去贺州玩（原图裁切16:9）",
       "approved": false,
@@ -355,7 +355,7 @@ window.STORY_DATA = {
     },
     "S11_08": {
       "id": "S11_08",
-      "src": "assets/S11_08.png",
+      "src": "assets/web-20261212/S11_08.webp",
       "thumb": "assets/thumbs/S11_08.jpg",
       "title": "去武汉玩（原图裁切16:9）",
       "approved": false,
@@ -364,7 +364,7 @@ window.STORY_DATA = {
     },
     "S12_01": {
       "id": "S12_01",
-      "src": "assets/S12_01.jpg",
+      "src": "assets/web-20261212/S12_01.webp",
       "thumb": "assets/thumbs/S12_01.jpg",
       "title": "张杰演唱会轻挥荧光棒",
       "approved": false,
@@ -373,7 +373,7 @@ window.STORY_DATA = {
     },
     "S12_02": {
       "id": "S12_02",
-      "src": "assets/S12_02.jpg",
+      "src": "assets/web-20261212/S12_02.webp",
       "thumb": "assets/thumbs/S12_02.jpg",
       "title": "草莓音乐节侧身回应",
       "approved": false,
@@ -382,7 +382,7 @@ window.STORY_DATA = {
     },
     "S12_03": {
       "id": "S12_03",
-      "src": "assets/S12_03.jpg",
+      "src": "assets/web-20261212/S12_03.webp",
       "thumb": "assets/thumbs/S12_03.jpg",
       "title": "泰国大皇宫",
       "approved": false,
@@ -391,7 +391,7 @@ window.STORY_DATA = {
     },
     "S12_04": {
       "id": "S12_04",
-      "src": "assets/S12_04.jpg",
+      "src": "assets/web-20261212/S12_04.webp",
       "thumb": "assets/thumbs/S12_04.jpg",
       "title": "沙美岛海边",
       "approved": false,
@@ -490,7 +490,7 @@ window.STORY_DATA = {
     },
     "CARD01_growth": {
       "id": "CARD01_growth",
-      "src": "assets/CARD01_growth.png",
+      "src": "assets/web-20261212/CARD01_growth.webp",
       "thumb": "assets/thumbs/CARD01_growth.jpg",
       "title": "我们长大啦！",
       "approved": true,
@@ -499,7 +499,7 @@ window.STORY_DATA = {
     },
     "CARD02_hello": {
       "id": "CARD02_hello",
-      "src": "assets/CARD02_hello.png",
+      "src": "assets/web-20261212/CARD02_hello.webp",
       "thumb": "assets/thumbs/CARD02_hello.jpg",
       "title": "Hello啊！",
       "approved": true,
@@ -508,7 +508,7 @@ window.STORY_DATA = {
     },
     "CARD03_distance": {
       "id": "CARD03_distance",
-      "src": "assets/CARD03_distance.png",
+      "src": "assets/web-20261212/CARD03_distance.webp",
       "thumb": "assets/thumbs/CARD03_distance.jpg",
       "title": "兜兜转转，我们还是我们",
       "approved": true,
@@ -517,7 +517,7 @@ window.STORY_DATA = {
     },
     "CARD04_graduation": {
       "id": "CARD04_graduation",
-      "src": "assets/CARD04_graduation.png",
+      "src": "assets/web-20261212/CARD04_graduation.webp",
       "thumb": "assets/thumbs/CARD04_graduation.jpg",
       "title": "毕业喽！",
       "approved": true,
@@ -526,7 +526,7 @@ window.STORY_DATA = {
     },
     "CARD05_travel": {
       "id": "CARD05_travel",
-      "src": "assets/CARD05_travel.png",
+      "src": "assets/web-20261212/CARD05_travel.webp",
       "thumb": "assets/thumbs/CARD05_travel.jpg",
       "title": "去玩 去玩",
       "approved": true,
@@ -535,7 +535,7 @@ window.STORY_DATA = {
     },
     "CARD06_million": {
       "id": "CARD06_million",
-      "src": "assets/CARD06_million.png",
+      "src": "assets/web-20261212/CARD06_million.webp",
       "thumb": "assets/thumbs/CARD06_million.jpg",
       "title": "百万来啦",
       "approved": true,
@@ -544,7 +544,7 @@ window.STORY_DATA = {
     },
     "CARD07_love": {
       "id": "CARD07_love",
-      "src": "assets/CARD07_love.png",
+      "src": "assets/web-20261212/CARD07_love.webp",
       "thumb": "assets/thumbs/CARD07_love.jpg",
       "title": "BB我爱你",
       "approved": true,
@@ -625,7 +625,7 @@ window.STORY_DATA = {
     },
     "S03_school_photo_20261212": {
       "id": "S03_school_photo_20261212",
-      "src": "assets/S03_school_photo_20261212.png",
+      "src": "assets/web-20261212/S03_school_photo_20261212.webp",
       "thumb": "assets/thumbs/S03_school_photo_20261212.jpg",
       "title": "校园运动场合照",
       "approved": true,
@@ -634,7 +634,7 @@ window.STORY_DATA = {
     },
     "CARD01_bookends_20261212": {
       "id": "CARD01_bookends_20261212",
-      "src": "assets/CARD01_bookends_20261212.png",
+      "src": "assets/web-20261212/CARD01_bookends_20261212.webp",
       "thumb": "assets/thumbs/CARD01_bookends_20261212.jpg",
       "title": "首尾主题图",
       "approved": true,
@@ -691,8 +691,8 @@ window.STORY_DATA = {
           "title": "各自长大",
           "art": null,
           "video": {
-            "src": "assets/video/S01-growth-v2-20261206.mp4",
-            "poster": "assets/video/S01-growth-v2-20261206-poster.jpg",
+            "src": "assets/web-20261212/S01-growth-v2-20261206.mp4",
+            "poster": "assets/web-20261212/S01-growth-v2-20261206-poster.webp",
             "muted": true,
             "duration_seconds": 11.017,
             "approved_for_use": true
@@ -742,8 +742,8 @@ window.STORY_DATA = {
           "title": "同班初见",
           "art": null,
           "video": {
-            "src": "assets/video/S02-class-first-meet.mp4",
-            "poster": "assets/video/S02-class-first-meet-poster.jpg",
+            "src": "assets/web-20261212/S02-class-first-meet.mp4",
+            "poster": "assets/web-20261212/S02-class-first-meet-poster.webp",
             "muted": true,
             "autoplay": false,
             "duration_seconds": 10.079,
@@ -774,8 +774,8 @@ window.STORY_DATA = {
           "id": "haircut",
           "title": "分班后的短发",
           "video": {
-            "src": "assets/video/S02-haircut-tap.mp4",
-            "poster": "assets/video/S02-haircut-tap-poster.jpg",
+            "src": "assets/web-20261212/S02-haircut-tap.mp4",
+            "poster": "assets/web-20261212/S02-haircut-tap-poster.webp",
             "muted": true,
             "duration_seconds": 7.103,
             "autoplay": false,
@@ -819,8 +819,8 @@ window.STORY_DATA = {
           "reference": false,
           "pair": false,
           "video": {
-            "src": "assets/video/S02-messages-chat-20261212.mp4",
-            "poster": "assets/video/S02-messages-chat-20261212-poster.jpg",
+            "src": "assets/web-20261212/S02-messages-chat-20261212.mp4",
+            "poster": "assets/web-20261212/S02-messages-chat-20261212-poster.webp",
             "muted": true,
             "autoplay": true,
             "duration_seconds": 10.079,
@@ -853,8 +853,8 @@ window.STORY_DATA = {
           "reference": false,
           "pair": false,
           "video": {
-            "src": "assets/video/S03-running-medal-849c50e085.mp4",
-            "poster": "assets/video/S03-running-medal-849c50e085-poster.jpg",
+            "src": "assets/web-20261212/S03-running-medal-849c50e085.mp4",
+            "poster": "assets/web-20261212/S03-running-medal-849c50e085-poster.webp",
             "muted": true,
             "duration_seconds": 10.017,
             "approved_for_use": true
@@ -887,8 +887,8 @@ window.STORY_DATA = {
           "reference": false,
           "pair": false,
           "video": {
-            "src": "assets/video/S03-photo-together-20261212.mp4",
-            "poster": "assets/video/S03-photo-together-20261212-poster.jpg",
+            "src": "assets/web-20261212/S03-photo-together-20261212.mp4",
+            "poster": "assets/web-20261212/S03-photo-together-20261212-poster.webp",
             "muted": true,
             "autoplay": false,
             "duration_seconds": 10.078549,
@@ -964,8 +964,8 @@ window.STORY_DATA = {
           "title": "她藏在车站附近",
           "art": null,
           "video": {
-            "src": "assets/video/S05-hiding-gate.mp4",
-            "poster": "assets/video/S05-hiding-gate-poster.jpg",
+            "src": "assets/web-20261212/S05-hiding-gate.mp4",
+            "poster": "assets/web-20261212/S05-hiding-gate-poster.webp",
             "muted": true,
             "duration_seconds": 8.095,
             "autoplay": true,
@@ -998,8 +998,8 @@ window.STORY_DATA = {
           "title": "商场里的小K歌舱",
           "art": null,
           "video": {
-            "src": "assets/video/S05-booth-confess.mp4",
-            "poster": "assets/video/S05-booth-confess-poster.jpg",
+            "src": "assets/web-20261212/S05-booth-confess.mp4",
+            "poster": "assets/web-20261212/S05-booth-confess-poster.webp",
             "muted": true,
             "autoplay": false,
             "duration_seconds": 10.079,
@@ -1052,8 +1052,8 @@ window.STORY_DATA = {
           "reference": false,
           "pair": false,
           "video": {
-            "src": "assets/video/S06-summer.mp4",
-            "poster": "assets/video/S06-summer-poster.jpg",
+            "src": "assets/web-20261212/S06-summer.mp4",
+            "poster": "assets/web-20261212/S06-summer-poster.webp",
             "muted": true,
             "duration_seconds": 10.017,
             "approved_for_use": true,
@@ -1080,8 +1080,8 @@ window.STORY_DATA = {
           "reference": false,
           "pair": false,
           "video": {
-            "src": "assets/video/S06-colleges.mp4",
-            "poster": "assets/video/S06-colleges-poster.jpg",
+            "src": "assets/web-20261212/S06-colleges.mp4",
+            "poster": "assets/web-20261212/S06-colleges-poster.webp",
             "muted": true,
             "duration_seconds": 10.017,
             "approved_for_use": true
@@ -1134,8 +1134,8 @@ window.STORY_DATA = {
           "reference": false,
           "pair": false,
           "video": {
-            "src": "assets/video/S07-together.mp4",
-            "poster": "assets/video/S07-together-poster.jpg",
+            "src": "assets/web-20261212/S07-together.mp4",
+            "poster": "assets/web-20261212/S07-together-poster.webp",
             "muted": true,
             "duration_seconds": 15.017,
             "approved_for_use": true
@@ -1295,8 +1295,8 @@ window.STORY_DATA = {
           "reference": false,
           "pair": false,
           "video": {
-            "src": "assets/video/S08-distance-4c5ffc4eb7.mp4",
-            "poster": "assets/video/S08-distance-4c5ffc4eb7-poster.jpg",
+            "src": "assets/web-20261212/S08-distance-4c5ffc4eb7.mp4",
+            "poster": "assets/web-20261212/S08-distance-4c5ffc4eb7-poster.webp",
             "muted": true,
             "duration_seconds": 15.567,
             "approved_for_use": true
@@ -1449,8 +1449,8 @@ window.STORY_DATA = {
           "reference": false,
           "pair": false,
           "video": {
-            "src": "assets/video/S09-reunion-8e89f74148.mp4",
-            "poster": "assets/video/S09-reunion-8e89f74148-poster.jpg",
+            "src": "assets/web-20261212/S09-reunion-8e89f74148.mp4",
+            "poster": "assets/web-20261212/S09-reunion-8e89f74148-poster.webp",
             "muted": true,
             "duration_seconds": 16.2,
             "approved_for_use": true
@@ -1613,8 +1613,8 @@ window.STORY_DATA = {
           "reference": false,
           "pair": false,
           "video": {
-            "src": "assets/video/S10-home-entry-20261212.mp4",
-            "poster": "assets/video/S10-home-entry-20261212-poster.jpg",
+            "src": "assets/web-20261212/S10-home-entry-20261212.mp4",
+            "poster": "assets/web-20261212/S10-home-entry-20261212-poster.webp",
             "muted": true,
             "autoplay": false,
             "duration_seconds": 10.078549,
@@ -2070,8 +2070,8 @@ window.STORY_DATA = {
           "reference": false,
           "pair": false,
           "video": {
-            "src": "assets/video/S13-daily.mp4",
-            "poster": "assets/video/S13-daily-poster.jpg",
+            "src": "assets/web-20261212/S13-daily.mp4",
+            "poster": "assets/web-20261212/S13-daily-poster.webp",
             "muted": true,
             "duration_seconds": 12.017,
             "approved_for_use": true
@@ -2235,8 +2235,8 @@ window.STORY_DATA = {
           "reference": false,
           "pair": false,
           "video": {
-            "src": "assets/video/S14-home.mp4",
-            "poster": "assets/video/S14-home-poster.jpg",
+            "src": "assets/web-20261212/S14-home.mp4",
+            "poster": "assets/web-20261212/S14-home-poster.webp",
             "muted": true,
             "duration_seconds": 11.017,
             "approved_for_use": true,
@@ -2270,7 +2270,7 @@ window.STORY_DATA = {
     }
   ],
   "travelCamera": {
-    "foreground": "assets/travel-camera/SonyA6000.png",
+    "foreground": "assets/web-20261212/SonyA6000.webp",
     "source": "03_人物场景与动作素材/旅行相机前景_20261206/待审核/SonyA6000_透明前景_待审核.png",
     "approved_for_use": true,
     "advance_gesture": "right-to-left",
@@ -2402,7 +2402,7 @@ window.STORY_DATA = {
     "S03_05"
   ],
   "backgroundMusic": {
-    "src": "assets/audio/A-Thousand-Years-20261212.mp3",
+    "src": "assets/web-20261212/A-Thousand-Years-20261212.mp3",
     "title": "Christina Perri - A Thousand Years",
     "loop": true,
     "volume": 0.45,

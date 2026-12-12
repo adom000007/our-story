@@ -379,7 +379,7 @@
     else if(musicUnlocked)playMusic();
   });
   function progress(info){
-    const percent=info.total?Math.min(100,Math.floor(info.bytes/info.total*100)):0;
+    const percent=info.total?Math.min(100,Math.round(info.bytes/info.total*1000)/10):0;
     $('asset-progress').setAttribute('aria-valuenow',String(percent));
     $('asset-progress').setAttribute('aria-valuetext',`已准备${info.completed}项，共${info.count}项`);
     $('asset-progress-fill').style.width=percent+'%';

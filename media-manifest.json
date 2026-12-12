@@ -1,14 +1,14 @@
 [
   {
     "id": "S01_growth",
-    "src": "assets/video/S01-growth-v2-20261206.mp4",
-    "poster": "assets/video/S01-growth-v2-20261206-poster.jpg",
+    "src": "assets/web-20261212/S01-growth-v2-20261206.mp4",
+    "poster": "assets/web-20261212/S01-growth-v2-20261206-poster.webp",
     "original": "03_人物场景与动作素材/用户最新成片_七图更新_20261206/各自长大.mp4",
     "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/各自长大.mp4",
     "approved_for_use": true,
     "authorization": "用户本轮要求以结果文件夹现有全部视频为最新版本更新",
-    "sha256": "46c3f951672db70998d5ae698cf78530632c4e6316f924bbfe854b8add6c21ff",
-    "exact_copy": true,
+    "sha256": "0e1903e45aa7592659cc4ecece85ab4a4cdc4634e2883ae3a9af9d72136cafef",
+    "exact_copy": false,
     "duration_seconds": 11.017,
     "resolution": [
       1280,
@@ -17,17 +17,17 @@
     "browser_muted": true,
     "end_behavior": "advance",
     "auto_continue": false,
-    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧"
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S03_running_medal",
     "end_behavior": "advance",
     "auto_continue": false,
-    "src": "assets/video/S03-running-medal-849c50e085.mp4",
-    "poster": "assets/video/S03-running-medal-849c50e085-poster.jpg",
+    "src": "assets/web-20261212/S03-running-medal-849c50e085.mp4",
+    "poster": "assets/web-20261212/S03-running-medal-849c50e085-poster.webp",
     "original": "03_人物场景与动作素材/用户最新成片_七图更新_20261206/S03-女生跑步及领奖.mp4",
     "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/S03-女生跑步及领奖.mp4",
-    "sha256": "849c50e0856335ca30ed353000ebca252e3838983de38fced13c132c49faf1be",
+    "sha256": "be1ec7157aa9f6bb33ee4f9355af26fd8e31b329d758d48bcc33fee6019a34d9",
     "resolution": [
       1280,
       720
@@ -35,20 +35,20 @@
     "duration_seconds": 10.017,
     "approved_for_use": true,
     "authorization": "用户本轮要求以结果文件夹现有全部视频为最新版本更新",
-    "exact_copy": true,
+    "exact_copy": false,
     "browser_muted": true,
-    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧"
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S06_summer",
-    "src": "assets/video/S06-summer.mp4",
-    "poster": "assets/video/S06-summer-poster.jpg",
+    "src": "assets/web-20261212/S06-summer.mp4",
+    "poster": "assets/web-20261212/S06-summer-poster.webp",
     "original": "03_人物场景与动作素材/用户最新成片_七图更新_20261206/S6-1.mp4",
     "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/S6-1.mp4",
     "approved_for_use": true,
     "authorization": "用户本轮要求以结果文件夹现有全部视频为最新版本更新",
-    "sha256": "755bbdadff6f4a18348dacc24b7451a7bac8eb361a71ab359ad2733050939182",
-    "exact_copy": true,
+    "sha256": "91f43f285fe6c96d62b2f3b13e6207611893b6cca833821c88484f035ac8921f",
+    "exact_copy": false,
     "duration_seconds": 10.017,
     "resolution": [
       1280,
@@ -57,18 +57,18 @@
     "browser_muted": true,
     "end_behavior": "advance",
     "auto_continue": true,
-    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧"
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S06_colleges",
-    "src": "assets/video/S06-colleges.mp4",
-    "poster": "assets/video/S06-colleges-poster.jpg",
+    "src": "assets/web-20261212/S06-colleges.mp4",
+    "poster": "assets/web-20261212/S06-colleges-poster.webp",
     "original": "03_人物场景与动作素材/用户最新成片_七图更新_20261206/S6-2.mp4",
     "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/S6-2.mp4",
     "approved_for_use": true,
     "authorization": "用户本轮要求以结果文件夹现有全部视频为最新版本更新",
-    "sha256": "ab88171197806869e4f5e3476a7ca1fda16bc854bef73cc726e40dde04168daa",
-    "exact_copy": true,
+    "sha256": "d7e3fc0d55eebfe5bb765e20461f7bd325dd9cf4af82deb2a1a0d0f7840c2787",
+    "exact_copy": false,
     "duration_seconds": 10.017,
     "resolution": [
       1280,
@@ -77,18 +77,18 @@
     "browser_muted": true,
     "end_behavior": "advance",
     "auto_continue": false,
-    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧"
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S07_together_video",
-    "src": "assets/video/S07-together.mp4",
-    "poster": "assets/video/S07-together-poster.jpg",
+    "src": "assets/web-20261212/S07-together.mp4",
+    "poster": "assets/web-20261212/S07-together-poster.webp",
     "original": "03_人物场景与动作素材/用户最新成片_七图更新_20261206/S07.mp4",
     "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/S07.mp4",
     "approved_for_use": true,
     "authorization": "用户本轮要求以结果文件夹现有全部视频为最新版本更新",
-    "sha256": "fbe69779c0d53922d65065bd3cfc25f31e1cc667fbd435578e35a0c9c8f59cb0",
-    "exact_copy": true,
+    "sha256": "654595650214d176e5ed40afaf7ced32cb86b8620b167bf5dd34c5f35bdb834f",
+    "exact_copy": false,
     "duration_seconds": 15.017,
     "resolution": [
       1280,
@@ -97,18 +97,18 @@
     "browser_muted": true,
     "end_behavior": "advance",
     "auto_continue": false,
-    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧"
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S08_distance_video",
-    "src": "assets/video/S08-distance-4c5ffc4eb7.mp4",
-    "poster": "assets/video/S08-distance-4c5ffc4eb7-poster.jpg",
+    "src": "assets/web-20261212/S08-distance-4c5ffc4eb7.mp4",
+    "poster": "assets/web-20261212/S08-distance-4c5ffc4eb7-poster.webp",
     "original": "03_人物场景与动作素材/用户最新成片_七图更新_20261206/S08.mp4",
     "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/S08.mp4",
     "approved_for_use": true,
     "authorization": "用户本轮要求以结果文件夹现有全部视频为最新版本更新",
-    "sha256": "4c5ffc4eb7a508a8ba12d8e122d2f4ce591f93dfa24829d157bf9694f2b7b043",
-    "exact_copy": true,
+    "sha256": "66976fdcb49ff306979a0973800f17257570c437a4368e8d40c89397ed3f0ede",
+    "exact_copy": false,
     "duration_seconds": 15.567,
     "resolution": [
       1280,
@@ -117,18 +117,18 @@
     "browser_muted": true,
     "end_behavior": "advance",
     "auto_continue": false,
-    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧"
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S09_reunion_video",
-    "src": "assets/video/S09-reunion-8e89f74148.mp4",
-    "poster": "assets/video/S09-reunion-8e89f74148-poster.jpg",
+    "src": "assets/web-20261212/S09-reunion-8e89f74148.mp4",
+    "poster": "assets/web-20261212/S09-reunion-8e89f74148-poster.webp",
     "original": "03_人物场景与动作素材/用户最新成片_七图更新_20261206/S09.mp4",
     "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/S09.mp4",
     "approved_for_use": true,
     "authorization": "用户本轮要求以结果文件夹现有全部视频为最新版本更新",
-    "sha256": "8e89f7414813f307d092ea62573cff353b3ab170fd29d8fda988228f4c1b6694",
-    "exact_copy": true,
+    "sha256": "1cf937271b853d0c50d59ed4c562504e2e7490fa7e6911dc82b7923ac0521ef6",
+    "exact_copy": false,
     "duration_seconds": 16.2,
     "resolution": [
       1280,
@@ -137,18 +137,18 @@
     "browser_muted": true,
     "end_behavior": "advance",
     "auto_continue": false,
-    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧"
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S13_daily_video",
-    "src": "assets/video/S13-daily.mp4",
-    "poster": "assets/video/S13-daily-poster.jpg",
+    "src": "assets/web-20261212/S13-daily.mp4",
+    "poster": "assets/web-20261212/S13-daily-poster.webp",
     "original": "03_人物场景与动作素材/用户最新成片_七图更新_20261206/S13.mp4",
     "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/S13.mp4",
     "approved_for_use": true,
     "authorization": "用户本轮要求以结果文件夹现有全部视频为最新版本更新",
-    "sha256": "f3c701dbc5a210f009c4a2b8d433e1808eee2cca5d68ed85012145af28ad75ea",
-    "exact_copy": true,
+    "sha256": "b0bff593842e637ba4010bd2f7ff632275ebc4eec2bc56c43e8ca93dfd2e7ed9",
+    "exact_copy": false,
     "duration_seconds": 12.017,
     "resolution": [
       1280,
@@ -157,18 +157,18 @@
     "browser_muted": true,
     "end_behavior": "advance",
     "auto_continue": false,
-    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧"
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S14_home_video",
-    "src": "assets/video/S14-home.mp4",
-    "poster": "assets/video/S14-home-poster.jpg",
+    "src": "assets/web-20261212/S14-home.mp4",
+    "poster": "assets/web-20261212/S14-home-poster.webp",
     "original": "03_人物场景与动作素材/用户最新成片_七图更新_20261206/S14.mp4",
     "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/S14.mp4",
     "approved_for_use": true,
     "authorization": "用户本轮要求以结果文件夹现有全部视频为最新版本更新",
-    "sha256": "674112b560acef2d61b9b2f21325418cf93400806f2cd05868f7890d9d3455ec",
-    "exact_copy": true,
+    "sha256": "8bc01ca0f908df900aeaf015a8ba8213cebc7f3aa1d37fcbb7232ea3b0d15809",
+    "exact_copy": false,
     "duration_seconds": 11.017,
     "resolution": [
       1280,
@@ -177,18 +177,18 @@
     "browser_muted": true,
     "end_behavior": "advance",
     "auto_continue": false,
-    "processing": "用户当前MP4逐字节复制，不裁切不变速；封面提取原片第一帧"
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S02_messages_chat",
-    "src": "assets/video/S02-messages-chat-20261212.mp4",
-    "poster": "assets/video/S02-messages-chat-20261212-poster.jpg",
+    "src": "assets/web-20261212/S02-messages-chat-20261212.mp4",
+    "poster": "assets/web-20261212/S02-messages-chat-20261212-poster.webp",
     "original": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/聊天.mp4",
     "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/聊天.mp4",
     "approved_for_use": true,
     "authorization": "用户要求将S02/messages本页直接换成《聊天.mp4》",
-    "sha256": "a401e7eb92de6cbc85feda7469808767659c0d5e3f4a2c3e20ebc12062a8de08",
-    "exact_copy": true,
+    "sha256": "30b668ab8056053d4fe98e232208369ade5672954ee15d6ee9d64778be42e75a",
+    "exact_copy": false,
     "duration_seconds": 10.079,
     "resolution": [
       1280,
@@ -197,12 +197,12 @@
     "browser_muted": true,
     "end_behavior": "advance",
     "autoplay": true,
-    "processing": "MP4逐字节复制，不裁切不变速；首帧海报提取自原视频"
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S10_home_entry",
-    "src": "assets/video/S10-home-entry-20261212.mp4",
-    "poster": "assets/video/S10-home-entry-20261212-poster.jpg",
+    "src": "assets/web-20261212/S10-home-entry-20261212.mp4",
+    "poster": "assets/web-20261212/S10-home-entry-20261212-poster.webp",
     "muted": true,
     "autoplay": false,
     "duration_seconds": 10.078549,
@@ -211,19 +211,19 @@
     "original": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/合租进门.mp4",
     "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/合租进门.mp4",
     "authorization": "用户要求用本视频替换S10/home，首帧静止，书本拖放成功后播放",
-    "sha256": "d1459126c2686f6d89d8217a22b5362d9d26291ef202f0df81dd20a406ce6a6b",
-    "exact_copy": true,
+    "sha256": "8df3ffac05d71e03f1b2d8ec321e00fa8b237fd0168852e8d2ea18251ba8960f",
+    "exact_copy": false,
     "resolution": [
       1280,
       720
     ],
     "browser_muted": true,
-    "processing": "原视频逐字节复制，不裁切不变速；海报由AVFoundation提取原片0秒第一帧"
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S03_photo_together",
-    "src": "assets/video/S03-photo-together-20261212.mp4",
-    "poster": "assets/video/S03-photo-together-20261212-poster.jpg",
+    "src": "assets/web-20261212/S03-photo-together-20261212.mp4",
+    "poster": "assets/web-20261212/S03-photo-together-20261212-poster.webp",
     "muted": true,
     "autoplay": false,
     "duration_seconds": 10.078549,
@@ -232,13 +232,13 @@
     "original": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/合照走到一起.mp4",
     "submitted_at": "06_审阅与验收/12_即梦整段视频制作包_V2_20261205/05_生成结果放这里/合照走到一起.mp4",
     "authorization": "用户要求首帧静止、拖相机播放、播完进入原相机拍照界面",
-    "sha256": "c00585ad58583a018fb34a19f36c3cdb5e350247bcb7ec0c95a2e1adec804e1d",
-    "exact_copy": true,
+    "sha256": "904bc68d10c816f8fd09cb04784088e57baa461643d8801fa95a2d8f1cb5b7e9",
+    "exact_copy": false,
     "resolution": [
       1280,
       720
     ],
     "browser_muted": true,
-    "processing": "原视频逐字节复制，不裁切不变速；0秒首帧海报由AVFoundation提取"
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   }
 ]

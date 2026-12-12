@@ -133,15 +133,15 @@
   },
   {
     "id": "S03_06",
-    "src": "assets/S03_06.jpg",
+    "src": "assets/web-20261212/S03_06.webp",
     "thumb": "assets/thumbs/S03_06.jpg",
     "title": "首次双人合照候选构图 B",
     "approved": false,
     "original": "03_人物场景与动作素材/现有插画快照/S03/S03_06.png",
     "exact_copy": false,
     "source_sha256": "2b3880d1f142f7536646fb8f55efca9a5040a68d3ab34c8ba6a3814a20488ca5",
-    "web_sha256": "87ba0f6215c7b30c150fab9ebd022798bb1f86cb80feb983e5a7409adc696252",
-    "processing": "仅等比例缩放及JPEG编码；未生成、扩图或改动作"
+    "web_sha256": "a9c65c2cdff6bde774c696176d789f800a7e2c91a4ec0d101aad73e62299af53",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S04_01",
@@ -361,171 +361,171 @@
   },
   {
     "id": "S10_01",
-    "src": "assets/S10_01.jpg",
+    "src": "assets/web-20261212/S10_01.webp",
     "thumb": "assets/thumbs/S10_01.jpg",
     "title": "陪伴她毕业",
     "approved": false,
     "original": "03_人物场景与动作素材/现有插画快照/S10/S10_01.png",
     "exact_copy": false,
     "source_sha256": "a072f0caf70adba0de418b0460d367b0fe99ec8560ae32d124c03d71597d1d87",
-    "web_sha256": "e20e196b4a31076f29e69b39c9c7c3e2b0fcab2fa0ba0e0542ca80b245cd2519",
-    "processing": "仅等比例缩放及JPEG编码；未生成、扩图或改动作"
+    "web_sha256": "82b8bd9cf58b69de47b4767cd1c3a9fd4bc446bc7f9e3a5cc0ace5c1cd22ff79",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S10_02",
-    "src": "assets/S10_02.jpg",
+    "src": "assets/web-20261212/S10_02.webp",
     "thumb": "assets/thumbs/S10_02.jpg",
     "title": "陪伴你毕业",
     "approved": false,
     "original": "03_人物场景与动作素材/现有插画快照/S10/S10_02.png",
     "exact_copy": false,
     "source_sha256": "b1be8dca4cc3d96055b6ffb0c1615079896cf54c2eca5c5aa1107b9d07cf21e4",
-    "web_sha256": "5e0d4a350735e0484760de3ed46998f8a511a96b134251d03be94b5a1000df90",
-    "processing": "仅等比例缩放及JPEG编码；未生成、扩图或改动作"
+    "web_sha256": "643a6c219e88074f76f0a94d9adaacb8349a642977f8ce00f0c52b782a68c89a",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S11_01",
-    "src": "assets/S11_01.jpg",
+    "src": "assets/web-20261212/S11_01.webp",
     "thumb": "assets/thumbs/S11_01.jpg",
     "title": "原有花墙",
     "approved": false,
     "original": "03_人物场景与动作素材/现有插画快照/S11/S11_01.png",
     "exact_copy": false,
     "source_sha256": "b854697d7df720d5b203145dfb4767442ccc319dadf0b6240e07f1e859449928",
-    "web_sha256": "f3f4a97c5afb3168127d37efe045d3a17b277d0efae913f355d421d17132b1a6",
-    "processing": "仅等比例缩放及JPEG编码；未生成、扩图或改动作"
+    "web_sha256": "aecb32829b451faccfb6eff58193323c3157d7a0506107d484d320ec2d4dd81e",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S11_02",
-    "src": "assets/S11_02.jpg",
+    "src": "assets/web-20261212/S11_02.webp",
     "thumb": "assets/thumbs/S11_02.jpg",
     "title": "原有郴州河滩",
     "approved": false,
     "original": "03_人物场景与动作素材/现有插画快照/S11/S11_02.png",
     "exact_copy": false,
     "source_sha256": "77aa436c82be2239156788b1b5876df1a0ae67def7983d970c49ce2e72d8a0f4",
-    "web_sha256": "39e33d623475c516eb835bd3134278a94597bb63526014a4a7602cca230b8168",
-    "processing": "仅等比例缩放及JPEG编码；未生成、扩图或改动作"
+    "web_sha256": "012d4e70a34b8a540caa07e3d0b01d65e1878c38b985d3f9958d83f747119b50",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S11_03",
-    "src": "assets/S11_03.jpg",
+    "src": "assets/web-20261212/S11_03.webp",
     "thumb": "assets/thumbs/S11_03.jpg",
     "title": "原有莽山",
     "approved": false,
     "original": "03_人物场景与动作素材/现有插画快照/S11/S11_03.png",
     "exact_copy": false,
     "source_sha256": "4abff96338b57680e967d6f26fb7acde8d6a6201a2a516552729d0cbb1ca2725",
-    "web_sha256": "69f12f399ff0c6ffe70b082a28d483ada3fad4b29235aa68ee002d6309436e16",
-    "processing": "仅等比例缩放及JPEG编码；未生成、扩图或改动作"
+    "web_sha256": "715e020049e370222b80a6f5014f76eb2bbf89b83d3f6fe58061f59b98733845",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S11_04",
-    "src": "assets/S11_04.jpg",
+    "src": "assets/web-20261212/S11_04.webp",
     "thumb": "assets/thumbs/S11_04.jpg",
     "title": "原有黄果树瀑布",
     "approved": false,
     "original": "03_人物场景与动作素材/现有插画快照/S11/S11_04.png",
     "exact_copy": false,
     "source_sha256": "5efb78752c4ec7d47c6a6b085c2075bffc66bbded44154d0f4874de604e30da6",
-    "web_sha256": "aa85200cf3b57ef1de6f7daaeadfdb51f132ef21d3d0f9f20a64aadd67a9825a",
-    "processing": "仅等比例缩放及JPEG编码；未生成、扩图或改动作"
+    "web_sha256": "3c0bd14fa6b1d82c7f2e2f80ba1c42efb6c0ce2742b3c7af707cf2d7b33112f0",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S11_05",
-    "src": "assets/S11_05.png",
+    "src": "assets/web-20261212/S11_05.webp",
     "thumb": "assets/thumbs/S11_05.jpg",
     "title": "周末去阳江（原图裁切16:9）",
     "approved": false,
     "original": "03_人物场景与动作素材/现有插画快照/S11/S11_05.png",
-    "exact_copy": true,
+    "exact_copy": false,
     "source_sha256": "42273253c68d1d921024e74a5f71b15bc70e9f7e6e9836c2363b76b8016f0f57",
-    "web_sha256": "42273253c68d1d921024e74a5f71b15bc70e9f7e6e9836c2363b76b8016f0f57",
-    "processing": "原始PNG逐字节复制"
+    "web_sha256": "6019d1d93fd84c5d840e21030b9298c1f81fb1511db09a17150517bec1ec9c40",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S11_06",
-    "src": "assets/S11_06.png",
+    "src": "assets/web-20261212/S11_06.webp",
     "thumb": "assets/thumbs/S11_06.jpg",
     "title": "去东莞玩（原图裁切16:9）",
     "approved": false,
     "original": "03_人物场景与动作素材/现有插画快照/S11/S11_06.png",
-    "exact_copy": true,
+    "exact_copy": false,
     "source_sha256": "a09a1c7203474b8df1d9cdbb65f8f36a8e2e0bfb04ccbeae433bf7d58855ea0e",
-    "web_sha256": "a09a1c7203474b8df1d9cdbb65f8f36a8e2e0bfb04ccbeae433bf7d58855ea0e",
-    "processing": "原始PNG逐字节复制"
+    "web_sha256": "1ebd434c568f115c01f8eb00f028145e9da82a984177f532f98153cecbc730e7",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S11_07",
-    "src": "assets/S11_07.png",
+    "src": "assets/web-20261212/S11_07.webp",
     "thumb": "assets/thumbs/S11_07.jpg",
     "title": "去贺州玩（原图裁切16:9）",
     "approved": false,
     "original": "03_人物场景与动作素材/现有插画快照/S11/S11_07.png",
-    "exact_copy": true,
+    "exact_copy": false,
     "source_sha256": "a4d45eec7b11b98be95b11d44a184d26f153e3ec772feef547f004663ebefb5d",
-    "web_sha256": "a4d45eec7b11b98be95b11d44a184d26f153e3ec772feef547f004663ebefb5d",
-    "processing": "原始PNG逐字节复制"
+    "web_sha256": "0d86b4819faec6acd0ce7adb8f4e42fa0c814d6735ebaf45f4c0a720520e8c6c",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S11_08",
-    "src": "assets/S11_08.png",
+    "src": "assets/web-20261212/S11_08.webp",
     "thumb": "assets/thumbs/S11_08.jpg",
     "title": "去武汉玩（原图裁切16:9）",
     "approved": false,
     "original": "03_人物场景与动作素材/现有插画快照/S11/S11_08.png",
-    "exact_copy": true,
+    "exact_copy": false,
     "source_sha256": "d4cea2c9735c7ad230d31873e24652c062aeb2107bd188f905425b76bef0f1ed",
-    "web_sha256": "d4cea2c9735c7ad230d31873e24652c062aeb2107bd188f905425b76bef0f1ed",
-    "processing": "原始PNG逐字节复制"
+    "web_sha256": "0e90cb135a7c9b777f4db4399bf4f6cd5f179df34217579344cf324620115320",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S12_01",
-    "src": "assets/S12_01.jpg",
+    "src": "assets/web-20261212/S12_01.webp",
     "thumb": "assets/thumbs/S12_01.jpg",
     "title": "张杰演唱会轻挥荧光棒",
     "approved": false,
     "original": "03_人物场景与动作素材/现有插画快照/S12/S12_01.png",
     "exact_copy": false,
     "source_sha256": "32e1110fbd3ee7d304c3ccaa2d176c3290d8858e048a6dc5d33aa83912620069",
-    "web_sha256": "688e48b71f55195788799a88ff7bda6df660820a22e51e5cde023f3b1d9ac4ea",
-    "processing": "仅等比例缩放及JPEG编码；未生成、扩图或改动作"
+    "web_sha256": "d67e23c48f27570463ee2c6f86d11a862a7f80301f03db4b91313634970ea7f8",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S12_02",
-    "src": "assets/S12_02.jpg",
+    "src": "assets/web-20261212/S12_02.webp",
     "thumb": "assets/thumbs/S12_02.jpg",
     "title": "草莓音乐节侧身回应",
     "approved": false,
     "original": "03_人物场景与动作素材/现有插画快照/S12/S12_02.png",
     "exact_copy": false,
     "source_sha256": "3b651e69042ce9cd1d83c22939fa3d9ff9366e9535dbe0e6b87502abe55cbcae",
-    "web_sha256": "e5c21ceecf8a15101684bd25bd633c6c4132785e6ed60211e5b1a0d494bff274",
-    "processing": "仅等比例缩放及JPEG编码；未生成、扩图或改动作"
+    "web_sha256": "8864eac94b6f2a8f4859f8c773205c312d5699db7c77c944382795f0cd0fc110",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S12_03",
-    "src": "assets/S12_03.jpg",
+    "src": "assets/web-20261212/S12_03.webp",
     "thumb": "assets/thumbs/S12_03.jpg",
     "title": "泰国大皇宫",
     "approved": false,
     "original": "03_人物场景与动作素材/现有插画快照/S12/S12_03.png",
     "exact_copy": false,
     "source_sha256": "0d31933c6bf77f571d6b505ae6d80c352443aad9988b8e74f1554ada195b7f68",
-    "web_sha256": "879e7bb1ef78119cd6e768823ca326cf23981935618263523457b3719c5ed6c9",
-    "processing": "仅等比例缩放及JPEG编码；未生成、扩图或改动作"
+    "web_sha256": "000e75ffcd2f4e598511a9e125c9bcea07b86f80f0c0c7140caf61377a2e4e4d",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S12_04",
-    "src": "assets/S12_04.jpg",
+    "src": "assets/web-20261212/S12_04.webp",
     "thumb": "assets/thumbs/S12_04.jpg",
     "title": "沙美岛海边",
     "approved": false,
     "original": "03_人物场景与动作素材/现有插画快照/S12/S12_04.png",
     "exact_copy": false,
     "source_sha256": "daa2117cc1821bb55946dc9ca47a2d8955bf902752c99285a8bc43710c87bf96",
-    "web_sha256": "9dd3b8961a72077b9cf50738b3d99fa7ce6c699b79d9d25b6aef38844d062df4",
-    "processing": "仅等比例缩放及JPEG编码；未生成、扩图或改动作"
+    "web_sha256": "d15ae45fc3ff603a64fe615814e30554d97ffb4d741093118f5f69ae246734c1",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S13_01",
@@ -649,87 +649,87 @@
   },
   {
     "id": "CARD01_growth",
-    "src": "assets/CARD01_growth.png",
+    "src": "assets/web-20261212/CARD01_growth.webp",
     "thumb": "assets/thumbs/CARD01_growth.jpg",
     "title": "我们长大啦！",
     "approved": true,
     "original": "03_人物场景与动作素材/七张过场图_20261206/01_CARD01_growth_用户原图.png",
-    "exact_copy": true,
+    "exact_copy": false,
     "source_sha256": "ebee396871230628162eae8f76dad325a4e0f6cf3451214a2e933206411ce57c",
-    "web_sha256": "ebee396871230628162eae8f76dad325a4e0f6cf3451214a2e933206411ce57c",
-    "processing": "原始PNG逐字节复制"
+    "web_sha256": "e1ce6474d7c229056091b52b57177aa9264ea422da1c2122c346f16da0174d27",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "CARD02_hello",
-    "src": "assets/CARD02_hello.png",
+    "src": "assets/web-20261212/CARD02_hello.webp",
     "thumb": "assets/thumbs/CARD02_hello.jpg",
     "title": "Hello啊！",
     "approved": true,
     "original": "03_人物场景与动作素材/七张过场图_20261206/02_CARD02_hello_用户原图.png",
-    "exact_copy": true,
+    "exact_copy": false,
     "source_sha256": "dd38c32ea9ac338b54eaad985fc260625a4067ab1f2c8583317f9e3f355dfdd4",
-    "web_sha256": "dd38c32ea9ac338b54eaad985fc260625a4067ab1f2c8583317f9e3f355dfdd4",
-    "processing": "原始PNG逐字节复制"
+    "web_sha256": "1af808deb2be745abda8f9b719b8da28972a089caf60ec03c0712a44bad4e7ed",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "CARD03_distance",
-    "src": "assets/CARD03_distance.png",
+    "src": "assets/web-20261212/CARD03_distance.webp",
     "thumb": "assets/thumbs/CARD03_distance.jpg",
     "title": "兜兜转转，我们还是我们",
     "approved": true,
     "original": "03_人物场景与动作素材/七张过场图_20261206/03_CARD03_distance_用户原图.png",
-    "exact_copy": true,
+    "exact_copy": false,
     "source_sha256": "f94ea0d8948bfc08f936fd10bfa729d3e8b2e7d64fb2c3e8eb13411a8ed7df0e",
-    "web_sha256": "f94ea0d8948bfc08f936fd10bfa729d3e8b2e7d64fb2c3e8eb13411a8ed7df0e",
-    "processing": "原始PNG逐字节复制"
+    "web_sha256": "a5f5c735ea931ba5a7a50bec96f85d9900b61e0c958857ccd7ebde5c5af14317",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "CARD04_graduation",
-    "src": "assets/CARD04_graduation.png",
+    "src": "assets/web-20261212/CARD04_graduation.webp",
     "thumb": "assets/thumbs/CARD04_graduation.jpg",
     "title": "毕业喽！",
     "approved": true,
     "original": "03_人物场景与动作素材/七张过场图_20261206/04_CARD04_graduation_用户原图.png",
-    "exact_copy": true,
+    "exact_copy": false,
     "source_sha256": "f03c7dc23c728e20b930e8718f1846349ca975fe281e8418a2ddd285b254c2c7",
-    "web_sha256": "f03c7dc23c728e20b930e8718f1846349ca975fe281e8418a2ddd285b254c2c7",
-    "processing": "原始PNG逐字节复制"
+    "web_sha256": "cef945664921c7ff2a7f29345918f1d8c5c7c26abe7907f397b8021e74820018",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "CARD05_travel",
-    "src": "assets/CARD05_travel.png",
+    "src": "assets/web-20261212/CARD05_travel.webp",
     "thumb": "assets/thumbs/CARD05_travel.jpg",
     "title": "去玩 去玩",
     "approved": true,
     "original": "03_人物场景与动作素材/七张过场图_20261206/05_CARD05_travel_用户原图.png",
-    "exact_copy": true,
+    "exact_copy": false,
     "source_sha256": "6d7cbd705afbfaaaa45cf5064d5c1c8d61a8433d379f9251d78ce431c62218b1",
-    "web_sha256": "6d7cbd705afbfaaaa45cf5064d5c1c8d61a8433d379f9251d78ce431c62218b1",
-    "processing": "原始PNG逐字节复制"
+    "web_sha256": "72c449b2cf9269bbe83d3f0972b329a55fd037047d1c21726c1bbc7a98e1e4a1",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "CARD06_million",
-    "src": "assets/CARD06_million.png",
+    "src": "assets/web-20261212/CARD06_million.webp",
     "thumb": "assets/thumbs/CARD06_million.jpg",
     "title": "百万来啦",
     "approved": true,
     "original": "03_人物场景与动作素材/七张过场图_20261206/06_CARD06_million_用户原图.png",
-    "exact_copy": true,
+    "exact_copy": false,
     "source_sha256": "e251c0187296aaf75a01405c955aad54f57943865e03f5c797283e56bdde7472",
-    "web_sha256": "e251c0187296aaf75a01405c955aad54f57943865e03f5c797283e56bdde7472",
-    "processing": "原始PNG逐字节复制"
+    "web_sha256": "1cd6cfb2d1fcb3934585739dd059186325b2dcc71005b62a9ee31f856a21266b",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "CARD07_love",
-    "src": "assets/CARD07_love.png",
+    "src": "assets/web-20261212/CARD07_love.webp",
     "thumb": "assets/thumbs/CARD07_love.jpg",
     "title": "BB我爱你",
     "approved": true,
     "original": "03_人物场景与动作素材/七张过场图_20261206/07_CARD07_love_用户原图.png",
-    "exact_copy": true,
+    "exact_copy": false,
     "source_sha256": "f09af1533dee1fdc5a13b3081d63e93e57821c129e94931d0712ce321fb8fcc0",
-    "web_sha256": "f09af1533dee1fdc5a13b3081d63e93e57821c129e94931d0712ce321fb8fcc0",
-    "processing": "原始PNG逐字节复制"
+    "web_sha256": "d1dbb145b093babb00b8ecb2f50af8f537dd7d04b65f933c6470d8ff59cc322a",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "S02_class_20261208",
@@ -829,26 +829,26 @@
   },
   {
     "id": "S03_school_photo_20261212",
-    "src": "assets/S03_school_photo_20261212.png",
+    "src": "assets/web-20261212/S03_school_photo_20261212.webp",
     "thumb": "assets/thumbs/S03_school_photo_20261212.jpg",
     "title": "校园运动场合照",
     "approved": true,
     "original": "03_人物场景与动作素材/已确认追加图片_20261212/S03_school_photo_20261212.png",
-    "exact_copy": true,
+    "exact_copy": false,
     "source_sha256": "ce2a99583c2c13e15a579439ed64e2abd858d849df74e65d710154f6c9ade441",
-    "web_sha256": "ce2a99583c2c13e15a579439ed64e2abd858d849df74e65d710154f6c9ade441",
-    "processing": "原始PNG逐字节复制；缩略图仅等比例缩小"
+    "web_sha256": "bb911d9d34915c231939c4b39cc7de322146aef8b332d2cb2b106adcbfff2a05",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   },
   {
     "id": "CARD01_bookends_20261212",
-    "src": "assets/CARD01_bookends_20261212.png",
+    "src": "assets/web-20261212/CARD01_bookends_20261212.webp",
     "thumb": "assets/thumbs/CARD01_bookends_20261212.jpg",
     "title": "首尾主题图",
     "approved": true,
     "original": "03_人物场景与动作素材/首尾图与BGM_20261212/首尾图_用户原图.png",
-    "exact_copy": true,
+    "exact_copy": false,
     "source_sha256": "5f01580f40b3d7b6f997742be186f5051e903a60a7af933a3b1d89c1752fd513",
-    "web_sha256": "5f01580f40b3d7b6f997742be186f5051e903a60a7af933a3b1d89c1752fd513",
-    "processing": "用户原始PNG逐字节复制，首尾复用"
+    "web_sha256": "cb5a771908df7af1a479bbda3ca0f95ce2727ca099436a8a16397205f308bd49",
+    "processing": "网页播放副本压缩：保持画面尺寸、比例及内容；视频不裁切不变速并移除原声轨；原始素材保留。"
   }
 ]
